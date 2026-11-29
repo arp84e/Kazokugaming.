@@ -1,7 +1,17 @@
 {
-  "generado": 1795892207603,
+  "generado": 1795912671874,
   "fuentesConError": [],
   "noticias": [
+    {
+      "titulo": "El videojuego de Iron Man de EA podría reaparecer en The Game Awards 2026 y hay dos pistas que apuntan a ello",
+      "resumen": "El videojuego de Iron Man de EA podría reaparecer en The Game Awards 2026 y hay dos pistas que apuntan a ello Kotaku en Español",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRUxwNTZLdk1Yc085QkNkNE9IZkJ3RU9OWlViMFZxRkdUclRVcVo5M1pkVnMwTjdDa0VobWFOWk1RQVhSUmNMVWFBQXpRRmZBQ3hNVmdnQkJFNm5fT0hKSzlMazVNTjAxNmQxeEtxYi0yUXR4Y0VZRW42OG8zeGZxUnlQWGZyXzdYM01rcGprcWl6QlA3Z1RPZTlqOS1YNnVKZGtFMWMyQVJlLVhJOUxjOTg4R0oxUm0yY2xLaWV6V2ViMTBjV3BLUXNPbDJReXAxMDlFTjBTZy1XUQ?oc=5",
+      "imagen": null,
+      "fuente": "Kotaku en Español",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1795892050000
+    },
     {
       "titulo": "Xbox Game Pass ya tiene seis juegos confirmados para diciembre de 2026 y cuatro cuentan con modo cooperativo",
       "resumen": "Xbox Game Pass ya tiene seis juegos confirmados para diciembre de 2026 y cuatro cuentan con modo cooperativo Kotaku en Español",
@@ -43,14 +53,14 @@
       "fecha": 1795871091000
     },
     {
-      "titulo": "Diez años después, los creadores de Quantum Break explican por qué seguimos sin una secuela",
-      "resumen": "Diez años después, los creadores de Quantum Break explican por qué seguimos sin una secuela Kotaku en Español",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdVZmbG15YkNJRGlXU3dhT0ZaNzJzYjhFN3hyc1EtRUFURVVfSEhIbURySExOTFg3a3pEUGw4SnY0RzVXZzRwVUJoWXlhc3VzZ3RjeHVFMHVlTXNuQmpaOVVnaXN1eUFnZVRjX1BzemdBYUc0c1AwUk5RNzlMV0x0WW5kcnpjNkwwcVowTnlzLVo2Wm5SQWtEanlhNGpTMVhFcWlOTWoyYlNnUHZMWUdTc3VGMl81Yjlwd25EQVowdHk?oc=5",
+      "titulo": "Google Play retira un videojuego acusado de copiar uno de los grandes fenómenos japoneses del momento",
+      "resumen": "Google Play retira un videojuego acusado de copiar uno de los grandes fenómenos japoneses del momento Kotaku en Español",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNV9YRkEzQkdCZVJXVHdEbjhCb00tOGp3dzE0RkhzT3hoUFN6ZGZmZllEaEhNUWh0UDlEcmRCUHk1VWFqVXltSlREM29aSzh3c2tNcXh0RG40V0lnQ3p3Q09KZUcyR0lQM0Z1czNJeWNlOW9fX1RiNVo0ZEo2MGtJYjJDMzVpM18ya2twY2pmOW50NkUwNXRLUjliUnk4VGY1MTc5djNPYzllVHlIQjhFRVVHNEpMSXZwaEk0UE5URHZFd2huNGxJNWJpVmU2UWc?oc=5",
       "imagen": null,
       "fuente": "Kotaku en Español",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1795855485000
+      "fecha": 1795868841000
     },
     {
       "titulo": "Ubisoft tiene grandes planes para Rayman y su esperado regreso podría ser solo el comienzo de una nueva era",
@@ -71,6 +81,16 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1795849227000
+    },
+    {
+      "titulo": "“Me está obligando a ser buena persona”: 'Grand Theft Auto VI' es tan realista que a algunos jugadores les está costando divertirse",
+      "resumen": "“Me está obligando a ser buena persona”: 'Grand Theft Auto VI' es tan realista que a algunos jugadores les está costando divertirse La Vangu…",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdmxoTC1PVUxNRll0eHZLVl9ZMEdQM21xeEpQYkhkNXE0Z1B2NVpJZTNhS05rbGxDNnFLZlpfdzlIMXJrNUljSTBJQjVHbTlRakJsRGEyem9FLWZDRlBPbDRMOTFFQVhJc1VZMkJ3UTU3YWhMckE3OGJwREVBSFgxaFVqSW55OGJ4OFFQMno4WWYzSDdzeG9ISWd3R0JCYUFoai16ZnROTUFabmJlRWRlSUZkT0I4by1zc3N0bjFnYW51SV9XaVZPek9qUUN2Z2FyLWZrMlV4elVGNFdGdGFhdWYxNGhydDItdkJUVFZXZjVJM0dnM0VMM2VWVdIBgAJBVV95cUxNeTZLWGZjUjJNdmhTSGR3UFZWaVRBMXVmWV9MYlUxVU1paGVNaTYxS3hKa20xSWw3dnNPSDBYUERGOUxEUjdaVTZ3cXFBckliS3NPSEpIeEZrMUNQSWZPcEFjS0Jjc2FqcHU0TkZGSkl2cEI5UVh4clE2UW81b2VJd2dxTWUxeS0ycUlOZklIcGJjQkVRYlp5SWlKdkV2cmVnMXYxS0ZmeWNWWHlHdWYxejVMT0NoeHNrcWlVbFMzV0JLNm41dmRGUkdqMldQZDVFejVpc3FPVV8tMWNzSjI3Y2pHcGZNXzZ5cnhYVVBzRmNoTjlrek5JYmhHX3N6d0s4?oc=5",
+      "imagen": null,
+      "fuente": "La Vanguardia",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1795845600000
     },
     {
       "titulo": "DC no tiene piedad con Superman: acaba de darle un superpoder que le drena la energía cada vez que lo utiliza",
@@ -113,16 +133,6 @@
       "fecha": 1795800628000
     },
     {
-      "titulo": "El esperado videojuego de Iron Man podría estar a punto de romper su silencio y hay varias pistas que apuntan a diciembre",
-      "resumen": "El esperado videojuego de Iron Man podría estar a punto de romper su silencio y hay varias pistas que apuntan a diciembre Kotaku en Español",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdUZwTjVLbk5xRDBObHZEcS1VRHpOOEFtZlZOXzRma3RNbDBQY29aVF9vU0lHSXJXR2NjQkdmNFZpQ2k5bUdVb1BaQWw5cFRKLTJIclVNT1l3bFZuaE93QTZoWUpoUmhSbkw3MEI2RFlzQ0NmbEl0c1ZzRHpmX19aYVR5T0JER1ZiWEpFcncwZzZtX3gtUzdhOGFNY1c5bE5XeURad1J5cXBfZU9ydk5FcVhjQmNQaGJLNi1yR0NEZ0FDcndLVkV6ZzhhcVhsSFFtMUpEcjJaWmtxWFlwNkg4RUkwZWJrd2ZPemc?oc=5",
-      "imagen": null,
-      "fuente": "Kotaku en Español",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1795799792000
-    },
-    {
       "titulo": "Hoy es Black Friday y estas son algunas de las mejores ofertas en Nintendo Switch 2, PC, portátiles y más que puedes aprovechar",
       "resumen": "Aunque muchas tiendas llevan inmersas en sus Black Friday desde hace semanas, el auténtico Black Friday es hoy, viernes 27 de noviembre. Y e…",
       "link": "https://www.vidaextra.com/seleccion/hoy-black-friday-estas-algunas-mejores-ofertas-nintendo-switch-2-pc-portatiles-que-puedes-aprovechar",
@@ -151,16 +161,6 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1795446005000
-    },
-    {
-      "titulo": "Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude",
-      "resumen": "Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude Xataka",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkhJc2l4bmRraEd3RmVYcXc2ZnFzb1BSWTBIOHNVNHZXeGtpd2pGclJEUUxOeV9VMkw1Qm50Z2V3V1JNMndhblp1eVpCT0tqWHRLd2JRT0FlRHB4eTVIbkFZS0N1dEN1d1Nvczd4T3lOanRFeXNyM183aXp3MVppb20xczJCemdJbW9rNXVZZ2Zjd2tNVlVicGNGWTlMRFVnYlhwcTVQNjJCNTBBalRJMGVYUUlYck05b2ZEQVh2eURQb2d6LW5hRkUyaDTSAdIBQVVfeXFMTnpuX2ViSEI0ZmU5ZWZudWl4VVYtai00a2VGa0ZwOU40UTRmOG9Kd3FENHhncThKQXpkeGdCM05wcGlFM1pybURqRUhucFMyclhEZWVmY3hncS10bUpqRU5iU2cwaFVRTFg4Zmp1WDlrd0RkbXVLek9rdDFJWlN2UWlpMmhIbnRfUGhjUXJsVWx0cXpleldzLTVIOWllQkc4SWdSQjdKNVBjd1dKck40cHZ2UUtwZW5sNkJLTXdBblJuMHlwOWF4aERHQUpoZl9aNDR3?oc=5",
-      "imagen": null,
-      "fuente": "Xataka",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1793865600000
     },
     {
       "titulo": "Director de Marketing de KRÜ: \"creemos que tenemos los méritos necesarios [...] para seguir haciendo crecer VALORANT en Latinoamérica\"",
