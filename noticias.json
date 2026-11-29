@@ -1,7 +1,27 @@
 {
-  "generado": 1795912671874,
+  "generado": 1795941978683,
   "fuentesConError": [],
   "noticias": [
+    {
+      "titulo": "El heredero de Guitar Hero quiere recuperar la magia de los videojuegos musicales y llegará con 95 canciones de grandes artistas",
+      "resumen": "El heredero de Guitar Hero quiere recuperar la magia de los videojuegos musicales y llegará con 95 canciones de grandes artistas Kotaku en E…",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdW9UT0pocnNuMEtiSU9tT3VrWVVZZGFZMWl6MDlnVmQ0anBNUkxfMFMzamdCSkNZbE5vd1BKOGdId2RMajBMWFY3QXVJVzg3MWgtMmdMX0ItTlFpZVVXZEtQWjBUak9JNEJJWnVKSERHSmpLQWp0VTZaczhMbGhVQjFyVXVoVWZ2NkdYc2F5MkNjSlY2aEloNGQ2aXd5Y2ZrZkszRUUtQ29MV19SemJHSnlhZi1hUGFkVzVKNHU0S2RIRTAzVVFvZFpJSV9TYzRJYm5ZaXBFcFFoNG1SRG93eHdGMFlpak9YeGpjU1VaUUV2MVU?oc=5",
+      "imagen": null,
+      "fuente": "Kotaku en Español",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1795940380000
+    },
+    {
+      "titulo": "Los 7.000 escalones de The Elder Scrolls V: Skyrim nunca fueron reales ni posibles: no había montaña para tanto escalón",
+      "resumen": "The Elder Scrolls V: Skyrim se convirtió en una leyenda por muchas razones: el mundo, las misiones, los mods, los memes y más. En mi opinión…",
+      "link": "https://www.vidaextra.com/rpg/7-000-escalones-the-elder-scrolls-v-skyrim-nunca-fueron-reales-posibles-no-habia-montana-para-escalon",
+      "imagen": "https://i.blogs.es/e11c0b/skyrim/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1795935623000
+    },
     {
       "titulo": "El videojuego de Iron Man de EA podría reaparecer en The Game Awards 2026 y hay dos pistas que apuntan a ello",
       "resumen": "El videojuego de Iron Man de EA podría reaparecer en The Game Awards 2026 y hay dos pistas que apuntan a ello Kotaku en Español",
@@ -51,16 +71,6 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1795871091000
-    },
-    {
-      "titulo": "Google Play retira un videojuego acusado de copiar uno de los grandes fenómenos japoneses del momento",
-      "resumen": "Google Play retira un videojuego acusado de copiar uno de los grandes fenómenos japoneses del momento Kotaku en Español",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNV9YRkEzQkdCZVJXVHdEbjhCb00tOGp3dzE0RkhzT3hoUFN6ZGZmZllEaEhNUWh0UDlEcmRCUHk1VWFqVXltSlREM29aSzh3c2tNcXh0RG40V0lnQ3p3Q09KZUcyR0lQM0Z1czNJeWNlOW9fX1RiNVo0ZEo2MGtJYjJDMzVpM18ya2twY2pmOW50NkUwNXRLUjliUnk4VGY1MTc5djNPYzllVHlIQjhFRVVHNEpMSXZwaEk0UE5URHZFd2huNGxJNWJpVmU2UWc?oc=5",
-      "imagen": null,
-      "fuente": "Kotaku en Español",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1795868841000
     },
     {
       "titulo": "Ubisoft tiene grandes planes para Rayman y su esperado regreso podría ser solo el comienzo de una nueva era",
@@ -133,16 +143,6 @@
       "fecha": 1795800628000
     },
     {
-      "titulo": "Hoy es Black Friday y estas son algunas de las mejores ofertas en Nintendo Switch 2, PC, portátiles y más que puedes aprovechar",
-      "resumen": "Aunque muchas tiendas llevan inmersas en sus Black Friday desde hace semanas, el auténtico Black Friday es hoy, viernes 27 de noviembre. Y e…",
-      "link": "https://www.vidaextra.com/seleccion/hoy-black-friday-estas-algunas-mejores-ofertas-nintendo-switch-2-pc-portatiles-que-puedes-aprovechar",
-      "imagen": "https://i.blogs.es/d545fd/black-friday/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1795799460000
-    },
-    {
       "titulo": "Chris Greeley, jefe global de Esports de LoL: \"España llevaba tiempo en nuestra lista y queríamos volver\"",
       "resumen": "Chris Greeley, jefe global de Esports de LoL: \"España llevaba tiempo en nuestra lista y queríamos volver\" MARCA",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORk9BX24yNGFrQ1luc1I0MUkyejlQZnhiUFhaOGtKdDVxZVBlSWJGRW9BWGdRUEhibEI5NFdhWWNEb3pySEg3SnNVZlRKM1Mtb1ktQWdvT05rWld2dzlNVWdwYzhvbDZVdXJwT3FfLUFPdHFoYjVmZ19feDgzLW1Ra1dBTXlEbjRpT0RUNVUxTVF5UVphZUdmaF8xeFBIS0I1UUFuS2tDaC1UcFdJM2V6cHA1UjlGdFBfX00wR19jQ21KLVpua1g3V0NCZ2hxWGpBVUliSUZWakHSAdgBQVVfeXFMT29xV1JRRDc2WWRYczZIWFlwSkNyb1NEVUh6bFZfc0xVcHlodUJtR2pzY0NGWHJrckhjSTZDOEh6dEtXemRZdmxVaFVkdWlLRE5TOXo4a1hvZVVaWDFiQmtoNVlRVmtQS1dVS2hUZzYycHZDaWJ0NWk1MGhtTkQ3bHhTbkp4MFRrTWthU29VcjMyY3ZmTEQ3TVQ5ZW1adVNFTGZCVEZyM2dYb09jMkt6Z2N3YUNXa0ZyNHh2OXdLN3NRTEdjdHhQampTeTkzY3RuSzc5R2xJR2tH?oc=5",
@@ -163,14 +163,14 @@
       "fecha": 1795446005000
     },
     {
-      "titulo": "Director de Marketing de KRÜ: \"creemos que tenemos los méritos necesarios [...] para seguir haciendo crecer VALORANT en Latinoamérica\"",
-      "resumen": "Director de Marketing de KRÜ: \"creemos que tenemos los méritos necesarios [...] para seguir haciendo crecer VALORANT en Latinoamérica\" Sheep…",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFFMR0pDeFhsQzJpMmtKd2RhQXQ3VUxJemM2RmNZbzNwNkpXX1ZRWldvWmJmMk1NRHZ0T0lZZ3B3RThXMkFtd0NRRXVoZm1BMDh4R3FVczcxcW1JNXAwRW0wMXlpaTBXdUxKMTdMNEN1enE4RXdwZUJhVDhQNWtQQ3BDbkViNktMWDFrUllUVnpEUFlnaHktOGVfSkN0b2JZbTZLYUFiT2xGWXFCdFI4UERqQnJMb0dWY05YTjBKc0ZHRzUzek5aUnZGRzVDTm1jSkk4WFJB?oc=5",
+      "titulo": "Red Bull Wings Cup España 2026",
+      "resumen": "Red Bull Wings Cup España 2026 Red Bull",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xcjZqTWJyd0UtQUdRQjBMSk1CX1ExT011WnBMV0hycktXNjNkaUs3dmpIQ3dRRFkyMlF2czV3ZTBobEs3Z1kwaGtXLWxtdHpudnhVdUxCLTlncjN2YndfZHlzcy03X0ZuMWFUTGxOMEQwWHBINXc?oc=5",
       "imagen": null,
-      "fuente": "Sheep Esports",
+      "fuente": "Red Bull",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1792047600000
+      "fecha": 1786449997000
     }
   ]
 }
