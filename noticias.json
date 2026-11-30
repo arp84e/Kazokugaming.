@@ -1,7 +1,37 @@
 {
-  "generado": 1795974597917,
+  "generado": 1795997585653,
   "fuentesConError": [],
   "noticias": [
+    {
+      "titulo": "Del fútbol a los videojuegos: la curiosa dedicatoria de Marcus Thuram a Lucía de GTA VI",
+      "resumen": "Del fútbol a los videojuegos: la curiosa dedicatoria de Marcus Thuram a Lucía de GTA VI El Gráfico",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOVAtQVR4ZGF5Y3RHUzhPajVuOWR5RUVoTUE3OEhwYVZJSFppVUk1cl9NSjQtUF9yaWxYaWc2SzhJakJUbWJ0VXZLbWFmWW9lcjlOV1FiZFVFQVFfbmNFYV83clZoQmhRdXd2ODBFVEdtMFN1US04OGxxWTdPVUU1UGE1UVRjSmdsVEs4aHJwM0NNTHdIVFVoMWJrVHlzVlR4Sklqb2Y0LVdlWlFiOEJhc3V0RmlVQXB6SmFrVFlZZEFHM2tFS0Z5V1dTVjZZS2pBaTFIQg?oc=5",
+      "imagen": null,
+      "fuente": "El Gráfico",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1795986480000
+    },
+    {
+      "titulo": "El nombre completo de Link en The Legend of Zelda es tan absurdo que hasta Nintendo se lo tomó a guasa",
+      "resumen": "Intentar comprender todos los misterios que rodean a The Legend of Zelda puede resultar una auténtica odisea. Entre las diferentes líneas te…",
+      "link": "https://www.vidaextra.com/aventura-plataformas/nombre-completo-link-the-legend-of-zelda-absurdo-que-nintendo-se-tomo-a-guasa",
+      "imagen": "https://i.blogs.es/1bb23d/zelda-link/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1795978827000
+    },
+    {
+      "titulo": "Guía completa de GTA 6: todas las misiones, coleccionables, armas, vehículos, trucos, secretos y consejos para el 100%",
+      "resumen": "Ya está con nosotros GTA 6 y el videojuego de Rockstar Games nos ofrece un mundo abierto enorme para explorar Leonida, por lo que podéis agu…",
+      "link": "https://www.vidaextra.com/guias-y-trucos/guia-completa-gta-6-todas-misiones-coleccionables-armas-vehiculos-trucos-secretos-consejos-para-100",
+      "imagen": "https://i.blogs.es/afcfb5/jason_and_lucia_02_landscape.0cosv-uzbpt91/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1795975226000
+    },
     {
       "titulo": "¿Qué demonios ha pasado en el capítulo 1200 del manga de One Piece? Explicando la nueva locura de Eiichiro Oda",
       "resumen": "Aviso: Spoilers del capítulo 1200 del manga de One Piece A lo largo de las últimas semanas, Eiichiro Oda ha ido colando en el manga de One P…",
@@ -31,26 +61,6 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1795965380000
-    },
-    {
-      "titulo": "Los videojuegos llevan dos generaciones llevándonos de la mano. 'GTA VI' ha vuelto a confiar en la inteligencia de los jugadores",
-      "resumen": "Los videojuegos llevan dos generaciones llevándonos de la mano. 'GTA VI' ha vuelto a confiar en la inteligencia de los jugadores Xataka",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWENnX1lNNXZWTlJKWHhWU0xpNmh4N1JacHVsZEY4ZTVCQ240dDQ4M19uRzE5RHh3NHZrbXBSdVEydUoydTVUWUEwWHFSQVplYlFqWFRLZGdjM3JqUFUyRndkdUM1WmJFMTlaaWJMbkl1RDJHWEhDVkRTZUhKUFRkZ2RXc25EWk5RQ3VyeVlLblVGUjVkRTdqQVUxaERTemxhZk5LajRVZzlpR1ZPTjRic05EbmtrLThoYnF5VE16RXY2UHRxb2cwVnoxOGZvVE1WaGln0gHYAUFVX3lxTE41ZmRjOFhtcDVreFNfVjBTTFpBYUFSc1lxZ3JSMkhhcUh2NU5abXAwY3RoS2NtZC1MRm85Tk5MMDgwdlcwR1NvcUJMY3hBT202QTN3bTYtSFRTaWZZZHphU2dnRU1oS0x1cE85Z2ZpWmNNTzRZdnJuTUJxV3F2T0FlN1JqV3JfQWR6N015R01GWG10VXBwTW9BdTFqQVE1dUc2amNJeTFrRTh0U1FsOVR4T3NYUFFmZXZ3VU84Q2ZXVWtjalpKQWZXa1FTam1VY2RVUG80SWJDQw?oc=5",
-      "imagen": null,
-      "fuente": "Xataka",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1795964426000
-    },
-    {
-      "titulo": "Todo lo que sabemos sobre 'GTA Online 2', el modo multijugador de 'GTA VI'",
-      "resumen": "Todo lo que sabemos sobre 'GTA Online 2', el modo multijugador de 'GTA VI' Xataka",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVhPeHZLcU9fYmNKQjBrSUdHeWVIVnY2c1A4TV9FRUFzb213dE5KX1o5NGtia3dRaUVoN1pTN3h4TXVMSUdqamtocks2a21ONGgxV2duTFdORml1ZzFvR05CZ1lvdlNLbDk0NzBSX1FEaXFsUW9pNVByTk1mTHRfTUtaTDVSZ19YbzZYcDU5SELSAZYBQVVfeXFMUHdSaTZXaDR0MkVTR2NKYUs2Zl8zUVZMSmM0Z1Nrc2ZEY0xGaEVxOUlpclhmckwwOER0SGs3LWZ5RmhQbldGY0NFdWtaXy1XTVdtTkxlbjZOaU1lc2o5RGM1NjcxS2NRTGFMSzMxd0plenE3bHBRM0lQUGhVcU1JS0V3LTljOHdnZ1VLQ0tPVVBWWFJRSy1n?oc=5",
-      "imagen": null,
-      "fuente": "Xataka",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1795955419000
     },
     {
       "titulo": "El GTA de Sony ambientado en Londres que terminó convertido en una serie de televisión",
@@ -83,26 +93,6 @@
       "fecha": 1795935623000
     },
     {
-      "titulo": "El videojuego de Iron Man de EA podría reaparecer en The Game Awards 2026 y hay dos pistas que apuntan a ello",
-      "resumen": "El videojuego de Iron Man de EA podría reaparecer en The Game Awards 2026 y hay dos pistas que apuntan a ello Kotaku en Español",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRUxwNTZLdk1Yc085QkNkNE9IZkJ3RU9OWlViMFZxRkdUclRVcVo5M1pkVnMwTjdDa0VobWFOWk1RQVhSUmNMVWFBQXpRRmZBQ3hNVmdnQkJFNm5fT0hKSzlMazVNTjAxNmQxeEtxYi0yUXR4Y0VZRW42OG8zeGZxUnlQWGZyXzdYM01rcGprcWl6QlA3Z1RPZTlqOS1YNnVKZGtFMWMyQVJlLVhJOUxjOTg4R0oxUm0yY2xLaWV6V2ViMTBjV3BLUXNPbDJReXAxMDlFTjBTZy1XUQ?oc=5",
-      "imagen": null,
-      "fuente": "Kotaku en Español",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1795892050000
-    },
-    {
-      "titulo": "Xbox Game Pass ya tiene seis juegos confirmados para diciembre de 2026 y cuatro cuentan con modo cooperativo",
-      "resumen": "Xbox Game Pass ya tiene seis juegos confirmados para diciembre de 2026 y cuatro cuentan con modo cooperativo Kotaku en Español",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb1ZGMnVob1dDZTZjQWNycHJlbEw2dGZIUEJfSVVKbUxFc0k0M29ISFd3QnBYbm9oT0ZBTEx4eDdBelUxNHBiRGlVeUdhd1RtVnlIcWM1UUxKaW1nRl8wcGNSblZlbG4xLXN1dUhzM2IyUURJa0tRc2VUWXJxMXhOQnppU3Brc2NnaXlydXlzYXcyOHc3RDFFOThQek1qRG9iTGIxd3RGekJZOHo2XzJ1cHB5U3RrM1pua1NxZFZZUk94RktacUxfU3Bac0laT0NCb1M0ZDhOVng?oc=5",
-      "imagen": null,
-      "fuente": "Kotaku en Español",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1795891256000
-    },
-    {
       "titulo": "Mario también tiene su lado oscuro y hasta hubo un videojuego muy clásico en el que se convirtió en el gran villano",
       "resumen": "En los videojuegos de Nintendo hay algunos personajes considerados auténticos héroes por la cantidad de veces que han combatido contra el ma…",
       "link": "https://www.vidaextra.com/aventura-plataformas/mario-tambien-tiene-su-lado-oscuro-hubo-videojuego-muy-clasico-que-se-convirtio-gran-villano-1",
@@ -123,24 +113,24 @@
       "fecha": 1795871091000
     },
     {
-      "titulo": "Hay una ubicación de The Witcher 3 que no puedes encontrar en el juego y que solo puedes ver en un vídeo de hace 12 años",
-      "resumen": "A lo largo de los últimos meses, he repasado varios contenidos eliminados de The Witcher 3: Wild Hunt con motivo del lanzamiento gratuito de…",
-      "link": "https://www.vidaextra.com/rpg/hay-ubicacion-the-witcher-3-que-no-puedes-encontrar-juego-que-solo-puedes-ver-video-hace-12-anos",
-      "imagen": "https://i.blogs.es/3134f1/witcher/1024_2000.jpeg",
-      "fuente": "Vida Extra",
+      "titulo": "Cyberpunk 2077 parece un videojuego completamente diferente gracias a un nuevo mod en tercera persona",
+      "resumen": "Cyberpunk 2077 parece un videojuego completamente diferente gracias a un nuevo mod en tercera persona Kotaku en Español",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVdBNlZiUlZoTEg1RDloUHRWRXlPdVJDbzRzQk1QT3NjLXFQN1pUWXkyVHRzMHZFSml6emQ0VEZ2OWgwMDU3Rmt3OG1mQVNIZGFBQ0dUZEJ0OXA5aklOYkJaTnFUMFhUWV9DTXJYM1U5U1ZXcHdxVnA2QUEwcXZUOUEtVmVTMTZtN1NwMklvYXNyZkdpWnFDY2VZQWQ1WWpELXdKLXhoS3RiOWRLSjVhOWpvZjdlUnJ2UmxkTXhCc2pxSGdEcDIzYUg0aFJWenM?oc=5",
+      "imagen": null,
+      "fuente": "Kotaku en Español",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1795849227000
+      "fecha": 1795852800000
     },
     {
-      "titulo": "DC no tiene piedad con Superman: acaba de darle un superpoder que le drena la energía cada vez que lo utiliza",
-      "resumen": "Que el repertorio de poderes de Superman lleva décadas reinventándose no es ningún secreto. Hace poco, DC le confirió una habilidad que pare…",
-      "link": "https://www.vidaextra.com/comics/dc-no-tiene-piedad-superman-acaba-darle-nuevo-superpoder-que-le-drena-energia-cada-vez-que-utiliza",
-      "imagen": "https://i.blogs.es/cce9fa/superman/1024_2000.jpeg",
-      "fuente": "Vida Extra",
+      "titulo": "“Me está obligando a ser buena persona”: 'Grand Theft Auto VI' es tan realista que a algunos jugadores les está costando divertirse",
+      "resumen": "“Me está obligando a ser buena persona”: 'Grand Theft Auto VI' es tan realista que a algunos jugadores les está costando divertirse La Vangu…",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdmxoTC1PVUxNRll0eHZLVl9ZMEdQM21xeEpQYkhkNXE0Z1B2NVpJZTNhS05rbGxDNnFLZlpfdzlIMXJrNUljSTBJQjVHbTlRakJsRGEyem9FLWZDRlBPbDRMOTFFQVhJc1VZMkJ3UTU3YWhMckE3OGJwREVBSFgxaFVqSW55OGJ4OFFQMno4WWYzSDdzeG9ISWd3R0JCYUFoai16ZnROTUFabmJlRWRlSUZkT0I4by1zc3N0bjFnYW51SV9XaVZPek9qUUN2Z2FyLWZrMlV4elVGNFdGdGFhdWYxNGhydDItdkJUVFZXZjVJM0dnM0VMM2VWVdIBgAJBVV95cUxNeTZLWGZjUjJNdmhTSGR3UFZWaVRBMXVmWV9MYlUxVU1paGVNaTYxS3hKa20xSWw3dnNPSDBYUERGOUxEUjdaVTZ3cXFBckliS3NPSEpIeEZrMUNQSWZPcEFjS0Jjc2FqcHU0TkZGSkl2cEI5UVh4clE2UW81b2VJd2dxTWUxeS0ycUlOZklIcGJjQkVRYlp5SWlKdkV2cmVnMXYxS0ZmeWNWWHlHdWYxejVMT0NoeHNrcWlVbFMzV0JLNm41dmRGUkdqMldQZDVFejVpc3FPVV8tMWNzSjI3Y2pHcGZNXzZ5cnhYVVBzRmNoTjlrek5JYmhHX3N6d0s4?oc=5",
+      "imagen": null,
+      "fuente": "La Vanguardia",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1795809840000
+      "fecha": 1795845600000
     },
     {
       "titulo": "Chris Greeley, jefe global de Esports de LoL: \"España llevaba tiempo en nuestra lista y queríamos volver\"",
@@ -163,14 +153,24 @@
       "fecha": 1795446005000
     },
     {
-      "titulo": "Director de Marketing de KRÜ: \"creemos que tenemos los méritos necesarios [...] para seguir haciendo crecer VALORANT en Latinoamérica\"",
-      "resumen": "Director de Marketing de KRÜ: \"creemos que tenemos los méritos necesarios [...] para seguir haciendo crecer VALORANT en Latinoamérica\" Sheep…",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFFMR0pDeFhsQzJpMmtKd2RhQXQ3VUxJemM2RmNZbzNwNkpXX1ZRWldvWmJmMk1NRHZ0T0lZZ3B3RThXMkFtd0NRRXVoZm1BMDh4R3FVczcxcW1JNXAwRW0wMXlpaTBXdUxKMTdMNEN1enE4RXdwZUJhVDhQNWtQQ3BDbkViNktMWDFrUllUVnpEUFlnaHktOGVfSkN0b2JZbTZLYUFiT2xGWXFCdFI4UERqQnJMb0dWY05YTjBKc0ZHRzUzek5aUnZGRzVDTm1jSkk4WFJB?oc=5",
+      "titulo": "Los esports de LoL en 2027 y más allá",
+      "resumen": "Los esports de LoL en 2027 y más allá LoL Esports",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hdWR2b2VtMnJTVHllNjh1alFUZmh4MkpJc19XbXRxUTZKbEZWcVpKLWlzazAybmNZUE5JTmgzTHQ1X3FyOE9UTVV2Wk1xWWhpRmV4UWVWLUdyZGZfNXBNbGVldk85ekZtS1VacElB?oc=5",
       "imagen": null,
-      "fuente": "Sheep Esports",
+      "fuente": "LoL Esports",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1792047600000
+      "fecha": 1794556800000
+    },
+    {
+      "titulo": "Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude",
+      "resumen": "Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude Xataka",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkhJc2l4bmRraEd3RmVYcXc2ZnFzb1BSWTBIOHNVNHZXeGtpd2pGclJEUUxOeV9VMkw1Qm50Z2V3V1JNMndhblp1eVpCT0tqWHRLd2JRT0FlRHB4eTVIbkFZS0N1dEN1d1Nvczd4T3lOanRFeXNyM183aXp3MVppb20xczJCemdJbW9rNXVZZ2Zjd2tNVlVicGNGWTlMRFVnYlhwcTVQNjJCNTBBalRJMGVYUUlYck05b2ZEQVh2eURQb2d6LW5hRkUyaDTSAdIBQVVfeXFMTnpuX2ViSEI0ZmU5ZWZudWl4VVYtai00a2VGa0ZwOU40UTRmOG9Kd3FENHhncThKQXpkeGdCM05wcGlFM1pybURqRUhucFMyclhEZWVmY3hncS10bUpqRU5iU2cwaFVRTFg4Zmp1WDlrd0RkbXVLek9rdDFJWlN2UWlpMmhIbnRfUGhjUXJsVWx0cXpleldzLTVIOWllQkc4SWdSQjdKNVBjd1dKck40cHZ2UUtwZW5sNkJLTXdBblJuMHlwOWF4aERHQUpoZl9aNDR3?oc=5",
+      "imagen": null,
+      "fuente": "Xataka",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1793865600000
     }
   ]
 }
