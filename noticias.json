@@ -1,7 +1,47 @@
 {
-  "generado": 1796078025044,
+  "generado": 1796125752929,
   "fuentesConError": [],
   "noticias": [
+    {
+      "titulo": "Mass Effect Universe iba a responder a uno de los mayores misterios de la franquicia: \"Fue jodidamente genial\"",
+      "resumen": "La cancelación de Mass Effect Universe, conocido como Mass Effect 5, y el cierre de BioWare por parte de Electronic Arts será como la herida…",
+      "link": "https://www.vidaextra.com/rpg/mass-effect-universe-iba-a-responder-a-uno-mayores-misterios-franquicia-fue-jodidamente-genial",
+      "imagen": "https://i.blogs.es/fc63ce/mass-effect/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796121264000
+    },
+    {
+      "titulo": "El aluvión de lanzamientos en Steam, marcado por el auge de la IA, lleva a Valve a cancelar el Next Fest de febrero",
+      "resumen": "Algo a lo que nos ha acostumbrado Valve desde hace unos cuantos años es al hecho de celebrar el evento Steam Next Fest cada cuatro meses. Un…",
+      "link": "https://www.vidaextra.com/pc/aluvion-lanzamientos-steam-marcado-auge-ia-lleva-a-valve-a-cancelar-next-fest-febrero",
+      "imagen": "https://i.blogs.es/63e84e/steam/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796119503000
+    },
+    {
+      "titulo": "Quedan dos meses para que este MMORPG desaparezca para siempre, pero la comunidad lo ha rescatado con mejoras inéditas hasta ahora",
+      "resumen": "2027 comenzará con la misma tónica que se ha dado en 2026: el MMORPG llamado New World: Aetérnum cerrará sus servidores y, por ende, desapar…",
+      "link": "https://www.vidaextra.com/juegos-online/quedan-dos-meses-este-mmorpg-desaparezca-para-siempre-comunidad-ha-rescatado-mejoras-ineditas-ahora",
+      "imagen": "https://i.blogs.es/83398a/new-world/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796116440000
+    },
+    {
+      "titulo": "China autoriza más videojuegos que en todo 2025, pero sigue bloqueando la venta de GTA VI",
+      "resumen": "China autoriza más videojuegos que en todo 2025, pero sigue bloqueando la venta de GTA VI Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWU4Q2o1Und1bFJBVENmRnNuWTQ1SnN0bTlOQ0JJc0tmWVY5dGdaYjBBa2FITEpVQkFISVl1djgzV1dnWW54RzdRMmhFUkV3MHVZVnI4eUFxdXEzUEEwMHJFZVVWd1YtRndQWjJEV2JXdjFlNUU2OC04OGExN2Z3dUlJclRsQ2pnd0c4UFZIVmhJT010?oc=5",
+      "imagen": null,
+      "fuente": "Yahoo",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796110860000
+    },
     {
       "titulo": "Los creadores de Until Dawn y Little Nightmares 3 ya cocinan su próxima pesadilla de terror psicológico",
       "resumen": "Supermassive Games sigue fiel a su terreno favorito: el terror, incluso después de haber atravesado meses convulsos con despidos que afectar…",
@@ -33,16 +73,6 @@
       "fecha": 1796058139000
     },
     {
-      "titulo": "GTA 6 apunta a un récord histórico en la industria musical que ningún otro videojuego ha conseguido",
-      "resumen": "GTA 6 apunta a un récord histórico en la industria musical que ningún otro videojuego ha conseguido Kotaku en Español",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYk9QcjBILXNrQ29kTHZIYTZIRjlFU3h5WE1vdGxzMXJqeW9JMnZWOGZLcGZwT05zWU52Q2F3eXpkLW1IRlpzNzZOTEUwQXF4akppMlg5ZnhnYUlEMHJ1VFFDMEE3Y2x1a2lvQjFIdDBCUEpESU1kSm1yWGlYQTVDdm9RTjRXTllOd3B2X3V1WkVpVVM1OHRRQjNyaVNMOFBzczZLRklEd05nOEZzOENMZmZSMmxVTDJtaWRjVW9iTWdhUDA3dmlhMWxacWU?oc=5",
-      "imagen": null,
-      "fuente": "Kotaku en Español",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796057235000
-    },
-    {
       "titulo": "No necesitas 1.000 horas en juegos de estrategia para disfrutar de Dawn of War IV: basta con que te flipe Warhammer 40.000",
       "resumen": "Soy un completo negado en videojuegos de estrategia y gestión de recursos, desde Age of Empires, They Are Billions y Frostpunk hasta entrega…",
       "link": "https://www.vidaextra.com/analisis/no-necesitas-1-000-horas-juegos-estrategia-para-disfrutar-dawn-of-war-iv-basta-que-te-flipe-warhammer-40-000",
@@ -50,7 +80,7 @@
       "fuente": "Vida Extra",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796054422000
+      "fecha": 1796054400000
     },
     {
       "titulo": "El supuesto objetivo de la teoría conspiratoria que se han montado en el estudio de Mindseye: \"Incluso si gano, perderé mi casa\"",
@@ -61,36 +91,6 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1796051400000
-    },
-    {
-      "titulo": "Portátiles gaming, consolas, sets de LEGO y más: las mejores ofertas del Cyber Monday",
-      "resumen": "Este mes de noviembre cierra con el Cyber Monday, posiblemente la última ventana de ofertas importante antes de que llegue Navidad. El Black…",
-      "link": "https://www.vidaextra.com/seleccion/portatiles-gaming-consolas-sets-lego-mejores-ofertas-cyber-monday",
-      "imagen": "https://i.blogs.es/52c518/cyber-monday-vidaextra/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796046383000
-    },
-    {
-      "titulo": "Existe una escena en GTA VI fácil de perder que ahonda más en la relación de Jason y Mandy antes de la llegada de Lucía",
-      "resumen": "Por muchas horas que hayan pasado los jugadores en Leonida, el primer día de GTA VI buena parte de la audiencia tuvo la oportunidad de conoc…",
-      "link": "https://www.vidaextra.com/accion/existe-escena-gta-vi-facil-perder-que-ahonda-relacion-jason-mandy-antes-llegada-lucia",
-      "imagen": "https://i.blogs.es/556bca/mandy/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796043629000
-    },
-    {
-      "titulo": "Un grupo de fans ha creado GTA Fits, la herramienta definitiva para localizar al instante cualquier outfit en las tiendas de GTA 6",
-      "resumen": "Entre las muchas posibilidades que ofrece el mundo abierto de GTA 6 está la opción de acudir a tiendas de ropa u otros locales para modifica…",
-      "link": "https://www.vidaextra.com/accion/grupo-fans-ha-creado-gta-fits-herramienta-definitiva-para-localizar-al-instante-cualquier-outfit-tiendas-gta-6",
-      "imagen": "https://i.blogs.es/7dcca0/gta6-ultimate-edition-outfit/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796038227000
     },
     {
       "titulo": "Uno de los videojuegos más descargados del mundo prepara su salto al anime y ya sabemos cuándo llegará",
@@ -113,19 +113,19 @@
       "fecha": 1796013001000
     },
     {
-      "titulo": "Del fútbol a los videojuegos: la curiosa dedicatoria de Marcus Thuram a Lucía de GTA VI",
-      "resumen": "Del fútbol a los videojuegos: la curiosa dedicatoria de Marcus Thuram a Lucía de GTA VI El Gráfico",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOVAtQVR4ZGF5Y3RHUzhPajVuOWR5RUVoTUE3OEhwYVZJSFppVUk1cl9NSjQtUF9yaWxYaWc2SzhJakJUbWJ0VXZLbWFmWW9lcjlOV1FiZFVFQVFfbmNFYV83clZoQmhRdXd2ODBFVEdtMFN1US04OGxxWTdPVUU1UGE1UVRjSmdsVEs4aHJwM0NNTHdIVFVoMWJrVHlzVlR4Sklqb2Y0LVdlWlFiOEJhc3V0RmlVQXB6SmFrVFlZZEFHM2tFS0Z5V1dTVjZZS2pBaTFIQg?oc=5",
-      "imagen": null,
-      "fuente": "El Gráfico",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1795986480000
-    },
-    {
       "titulo": "Los creadores de Until Dawn preparan un nuevo videojuego de terror psicológico y una oferta de trabajo revela sus primeros detalles",
       "resumen": "Los creadores de Until Dawn preparan un nuevo videojuego de terror psicológico y una oferta de trabajo revela sus primeros detalles Kotaku e…",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaVNpM1hHMk5YYnl5RUY0dzRfU3dNekRGLWloODBPSGN0MWVpMFZ6Q0V0bUVPTUljUnUxTVRheEtLWmhhOVpkQlhMVlZRVWF0ZU5XNm5jYkgxbTVBUXlPOHN1LXVUd3ctODNnZldfczBISjVLYzBzT1ZxZGRxMDJBYzFFMkVwQWVKcTBIdTJRdjRvdkNWZ0cwd3RBbkxuQkdNUFRNMmJTYUM1UkgwVmFYaE1falVUTVB5MGJVMnFzWl9taXFGdmoyelJoc1BpS2Z1NUpld0hLVnlDaW50NXY2cVlObUx1U09Hb2ZmdHBRU0hmY2dkSnpN?oc=5",
+      "imagen": null,
+      "fuente": "Kotaku en Español",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1795939200000
+    },
+    {
+      "titulo": "Una filtración revela el ambicioso videojuego de Star Wars que EA canceló y que recordaba a Uncharted",
+      "resumen": "Una filtración revela el ambicioso videojuego de Star Wars que EA canceló y que recordaba a Uncharted Kotaku en Español",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY2FER3A1dkZfOGhoYXJtWHpmY0VJdS1feUNLcDZERmhnY2RGS2hQLVBEOEc5VDVsWWZtMFFmZER0a051dmdVMWxlOFVNZHpQelBVckxiaWZiZnlxRXVvbGc0Sk9IYTZBZTFxOUxXbkp0bEdtVWRkNTAxV1NDMUdwS015VXlhMDl5VGhyZHhOMFhBbWl0NExXLXNSSTVNRzhiRG84cnNUZm4tWmdEZWdfMzZtbDhNcXU1cklHeHhTWkhuWTg4aGRETEJMWFZtaEE?oc=5",
       "imagen": null,
       "fuente": "Kotaku en Español",
       "categoria": "Videojuegos",
@@ -163,14 +163,14 @@
       "fecha": 1793865600000
     },
     {
-      "titulo": "LoL Esports |",
-      "resumen": "LoL Esports | LoL Esports",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsSEVTeGVZYjQxZzBHNXVCbXd5cVdwaV9WMnJMVWR2Q1ptLTZ1T05sOFF5blMteWp3UHhELW9aY0QwNnViVzh5NThaTjFXbGZFT2o3UXlQMjlpQTdTYnNqZjhB?oc=5",
+      "titulo": "La UCAM representará a España en los UNIVERSITY Esports Masters 2026 de League of Legends y VALORANT",
+      "resumen": "La UCAM representará a España en los UNIVERSITY Esports Masters 2026 de League of Legends y VALORANT UCAM Deportes",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1FIT2ZFcDZ2emhDSWJoazJsUGJqNlZaMTkzWDdDNF84MkFwOUZUSUktVm9qSUg1N1VrZEUzSGpsR2VpMHlhV2hXSVFhUVlaNUZZQmRleE9BWmRKTU5yZENqc2Faci12aEFnUGtDOUZDUHVmUXJKZVduVFQ1eGt0d3FoSVdCUF9Gc0VRU1lOOXdqd056V1FHeXByYTRmRmRaRjRiUzhaaTladWZFWHRlZ2czX01tdGkxaXY5NWdWNA?oc=5",
       "imagen": null,
-      "fuente": "LoL Esports",
+      "fuente": "UCAM Deportes",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1791183600000
+      "fecha": 1783494000000
     }
   ]
 }
