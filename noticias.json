@@ -1,146 +1,136 @@
 {
-  "generado": 1796208688797,
+  "generado": 1796304240034,
   "fuentesConError": [],
   "noticias": [
     {
-      "titulo": "Un jugador de GTA 6 lleva dos semanas sin salir del Capítulo 1 y es la envidia de toda la comunidad: \"Estoy encantado\"",
-      "resumen": "La mayoría de jugadores de GTA 6 empezaron su aventura con Jason y Lucía hace dos semanas y actualmente están lidiando con el caos de los ca…",
-      "link": "https://www.vidaextra.com/accion/jugador-gta-6-lleva-dos-semanas-salir-capitulo-1-envidia-toda-comunidad-estoy-encantado",
-      "imagen": "https://i.blogs.es/a97a7b/gta-6/1024_2000.jpeg",
+      "titulo": "Rockstar se ha dejado más pasta en la banda sonora de GTA 6 que lo que costó crear el GOTY 2025",
+      "resumen": "Todavía estamos expectantes por conocer el presupuesto de GTA 6, pero podemos dar por seguro que superará la barrera de los 1.000 millones d…",
+      "link": "https://www.vidaextra.com/accion/rockstar-se-ha-dejado-pasta-banda-sonora-gta-6-que-que-costo-crear-goty-2025",
+      "imagen": "https://i.blogs.es/3abf0a/vice_city_18.001ebutl6h-9w/1024_2000.jpeg",
       "fuente": "Vida Extra",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796203140000
+      "fecha": 1796301140000
     },
     {
-      "titulo": "Las gangas del día hoy (miércoles 2 de diciembre) en televisiones, videojuegos, auriculares y más",
-      "resumen": "Las gangas del día hoy (miércoles 2 de diciembre) en televisiones, videojuegos, auriculares y más Xataka",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkdZbFY0ckU1d1Z6cTZoUDJnSG80ZjhoUEZ6X2JJckcwek9TTXhjQV8tVkp6ekpjaUQyUE5BdkduSEM5WFhjenphVlUzOGJKY3pyLU55LXIxR216QlRiNkYyUU8wRHFyRTlnVzFpQ3N3VklXZG5IVWptWTQwWWxRRHFld2tDS1JWWkxOR0xHSXJRd21SeFdNbTdQZWx1S0Ric1BZU3B1dkFKQdIBrwFBVV95cUxNLUxYM1A1U3pkcnpOeTN4anB6b1ZLalRqUHdEWVhqRnZEbE9PeUtHdFBMdFFQSGVTbVNjUTJna05QcjVVa0NNYWwxU2hwZHFjVVU1b3RaUXZsQjFZNlMzbVNUUV9RZlVzTFRydzJZWTdjbnF0OVNtSVhHekh2Q2ZoSVJtQUFLOXhfTWMtZXRvcjFfQnB5cmJISnpEV3VRd2Q5Wk1HUGVTRkgzR0xrX25j?oc=5",
-      "imagen": null,
-      "fuente": "Xataka",
+      "titulo": "Luke Dicken, ex jefe de IA en Take-Two, sobre los clones en Steam y los ports no oficiales: \"Es un botón turbo para gilipollas\"",
+      "resumen": "La llegada de la IA a nuestras vidas ha golpeado con fuerza, pero en los últimos meses han surgido preocupaciones más concretas en la indust…",
+      "link": "https://www.vidaextra.com/industria/luke-dicken-ex-jefe-ia-take-two-clones-steam-ports-no-oficiales-boton-turbo-para-gilipollas",
+      "imagen": "https://i.blogs.es/9e1866/ss_fcacc538fc140e1c0109dd1f156128246066d6c4.1920x1080/1024_2000.jpeg",
+      "fuente": "Vida Extra",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796200221000
+      "fecha": 1796297421000
     },
     {
-      "titulo": "Nintendo anuncia el lanzamiento de un nuevo videojuego de la saga Kirby para marzo de 2027",
-      "resumen": "Nintendo anuncia el lanzamiento de un nuevo videojuego de la saga Kirby para marzo de 2027 Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbnhOU09TWEViXzNadE5fOWlEeUFSVzloVm5uR0pZY3dUUFhHSUlVcHo2RUw5WXk4NTRVUUlqdzI4WkI3S0hxVno4d2I1MXlYa2JtajBFVTktZDV1U3lObG5TOVJyLUE5X09BSHF4M29BVGlEY0J4WFlKcUNCNUpnT2lNbEJLUFZzOE5ZeDM1ZVZweVFDS3E0?oc=5",
+      "titulo": "Si no aprovechaste las ofertas del Black Friday, Action te echa un cable: juegos de Nintendo Switch a 9,95 euros",
+      "resumen": "El Black Friday siempre es un gran momento para lograr grandes ofertas en videojuegos. Sin embargo, una vez terminado, Action no ha querido…",
+      "link": "https://www.vidaextra.com/seleccion/no-aprovechaste-ofertas-black-friday-action-te-echa-cable-juegos-nintendo-switch-a-9-95-euros",
+      "imagen": "https://i.blogs.es/522d1c/action-y-nintendo-switch/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796286206000
+    },
+    {
+      "titulo": "Estudiantes del ITLA crean videojuegos para prevenir la trata de personas con apoyo de la OIM",
+      "resumen": "Estudiantes del ITLA crean videojuegos para prevenir la trata de personas con apoyo de la OIM Acento",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeDU4bGd1VTdSRFA4MmFvcTd0aVJnM21FN2trR212ZFR1eUhncG9tLXd5ejA0UnNtU0hoNldvLWVNZVV3cGpPRkFfcWUxaFVxVVJCVUpfVlhUVmpRQWJZSFIzQ3RXWnRicVN6MTljRDJxWUhVLUc5TmpmSEoyUDdYTUp5SVRYNVktcHN3amhOZ1BDNXJmVjY3N0ZPd2I2QlVnaWlFckZfU3Z3V2N2UDBBcml6ZmdHSWpldVJJR3QtZngzRUdsdENxUDhfcjdnYjFPRHBURmFn0gHWAUFVX3lxTFB4NThsZ3VVN1JEUDgyYW9xN3RpUmczbUU3a2tHbXZkVHV5SGdwb20td3l6MDRSc21TSGg2V28tZU1lVXdwak9GQV9xZTFoVXFVUkJVSl9WWFRWalFBYllIUjNDdFdadGJxU3oxOWNEMnFZSFUtRzlOamZISjJQN1hNSnlJVFg1WS1wc3dqaE5nUEM1cmZWNjc3Rk93YjZCVWdpaUVyRl9TdndXY3ZQMEFyaXpmZ0dJamV1UklHdC1meDNFR2x0Q3FQOF9yN2diMU9EcFRGYWc?oc=5",
+      "imagen": null,
+      "fuente": "Acento",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796256902000
+    },
+    {
+      "titulo": "“Es la colección de videojuegos más importante de la historia”: GameStop pone en subasta la bóveda de la revista Game Informer que valdría millones de dólares",
+      "resumen": "“Es la colección de videojuegos más importante de la historia”: GameStop pone en subasta la bóveda de la revista Game Informer que valdría m…",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnAwVUNxOURqYjNvT2ZDdTVtaGk4ZzduSGpscGNmcUpodXFfeWNiOGhvRlRxSGJvYXBidU1XU0k5WU9FWVc2MTdudlJyYVBNbnVQR2tNZk10U1J4VkxQbVk2dlR1bFo4cnpfVUU3bWxkZkc3ZS05LWpFcjhRVHUwZmZna1lyOWptQlMwdmFiWF83S1pRY1VEYkozeWQwNGo2TGFGOTV3?oc=5",
       "imagen": null,
       "fuente": "Yahoo",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796191140000
+      "fecha": 1796255637000
     },
     {
-      "titulo": "Me he reído a carcajadas más en una hora de GTA 6 que en todo GTA 5 y lo echaba de menos",
-      "resumen": "Mi primera experiencia con todas las de la ley en la saga de Rockstar Games fue GTA IV y es difícil olvidar la huella que dejó en mí la aven…",
-      "link": "https://www.vidaextra.com/accion/me-he-reido-a-carcajadas-hora-gta-6-que-todo-gta-5-echaba",
-      "imagen": "https://i.blogs.es/046bd9/cal_hampton_03.0.q68-pt1to9z/1024_2000.jpeg",
+      "titulo": "No es la vida real, es GTA 6: así retrata Leonida un fotógrafo profesional gracias a exprimir el modo foto",
+      "resumen": "¿Es GTA 6 el videojuego con el mejor apartado gráfico de todos los tiempos? Nuestros ojos no engañan y cualquiera diría que sí, sobre todo s…",
+      "link": "https://www.vidaextra.com/accion/no-vida-real-gta-6-asi-retrata-leonida-fotografo-profesional-gracias-a-exprimir-modo-foto",
+      "imagen": "https://i.blogs.es/17cd8a/grand-theft-auto-vi_20261121204132_/1024_2000.jpeg",
       "fuente": "Vida Extra",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796158822000
+      "fecha": 1796245340000
     },
     {
-      "titulo": "Xbox Game Pass: confirmados los 14 juegos de diciembre y los 13 que lo abandonarán",
-      "resumen": "Acaba de empezar diciembre y Microsoft no ha querido esperar más para revelar cuáles serán los últimos videojuegos que se unirán a Xbox Game…",
-      "link": "https://www.vidaextra.com/xbox-series/xbox-game-pass-confirmados-14-juegos-diciembre-13-que-abandonaran",
-      "imagen": "https://i.blogs.es/bb3d01/tow2/1024_2000.jpeg",
+      "titulo": "Estos son los mejores videojuegos del año. Todos los galardonados en los Premios 3DJuegos Lenovo 2026",
+      "resumen": "Estos son los mejores videojuegos del año. Todos los galardonados en los Premios 3DJuegos Lenovo 2026 3DJuegos",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS0lNcWJtZkdtajNBZXdsMGVYYW96d2xpVGNYZlZaVDJLQUM2UW1tZTBEbjY2Z0pHQllldXlCdk96NGJtY0lLMmVyamstTWIyZVBiQi1vYThBVzlNbUY4TDZJWnFTVWdPZGFfLUhFTEIxVzVwekF2bEQyalNFc3p0QXJqajNRX05QcFhwWjl4Zjdjb3o4RjU0TzJZa2xoU2NHZWJkUXVnRVNsRW9qaXZUdGhMS0NnWU1sNnlRaU5MdTBhbUlxZm1JejVxbzdaUlhzNHdrQ9IB2gFBVV95cUxQbGpZWF9ueDRfRGRja3lHYncxWWFjVndiWFM4Wno3RUVYbmRPWmxhNEZ3T2VPb2gtaUdTUnVjaEZxeEdueG5vQ3ZVNWhCTm11YU16THhMTEdoTko0T252WmlpNjBDQ0xTcUVteTlIQlpTenJOa1Z6TDF5UmRuMXRjRlZJLWh1dG1GcG8xX2hqRFFwUWRGS2JWbjNIVjRXWFZRX0x6S1d1TmhZeEFOaHBPdlBIWldPbDlkSWFmeTFPR00zY0libWtfaXlFZE4yaTdZWmtRTTlMT3Nndw?oc=5",
+      "imagen": null,
+      "fuente": "3DJuegos",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796243100000
+    },
+    {
+      "titulo": "Pokémon GO: códigos, eventos, bonificaciones, recompensas y todos los Pokémon de diciembre de 2026",
+      "resumen": "Arranca el último mes del año en Pokémon GO y además lo hace por todo lo alto con el inicio de la Temporada Destinos de Ensueño, que ya vien…",
+      "link": "https://www.vidaextra.com/rpg/pokemon-go-codigos-eventos-bonificaciones-recompensas-todos-pokemon-diciembre-2026",
+      "imagen": "https://i.blogs.es/4e9dd0/pokemon-kyurem/1024_2000.jpeg",
       "fuente": "Vida Extra",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796147418000
+      "fecha": 1796237990000
     },
     {
-      "titulo": "Marathon lo volverá a intentar: será gratis durante una semana y añadirá un modo PVE permanente junto a más contenido con la Temporada 3",
-      "resumen": "Si algo ha quedado claro en los últimos meses es que a Bungie le ha tocado hacer malabares para mantener a flote Marathon. Tras verse obliga…",
-      "link": "https://www.vidaextra.com/fps/marathon-volvera-a-intentar-sera-gratis-durante-semana-anadira-modo-pve-permanente-a-contenido-temporada-3",
-      "imagen": "https://i.blogs.es/43ca7d/marathon/1024_2000.jpeg",
+      "titulo": "Es oficial: Dan Clancy deja de ser el CEO de Twitch tras haber \"consumido gran parte de mi tiempo y energía\"",
+      "resumen": "Ha formado parte de Twitch desde el 2019, pero ha sido en los últimos cuatro años cuando Dan Clancy se ha convertido en el rostro principal…",
+      "link": "https://www.vidaextra.com/industria/oficial-dan-clancy-deja-ser-ceo-twitch-haber-consumido-gran-parte-mi-tiempo-energia",
+      "imagen": "https://i.blogs.es/1bbb0c/1200_900/1024_2000.jpeg",
       "fuente": "Vida Extra",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796146340000
+      "fecha": 1796233277000
     },
     {
-      "titulo": "XBOX está a punto de cerrar la venta de Arkane Studios, garantizando el futuro del juego de Blade, según The Verge",
-      "resumen": "Una de las cuentas que hay pendientes antes de que acabe este 2026 es la de saber de una vez por todas cuál es el destino que le aguardará a…",
-      "link": "https://www.vidaextra.com/industria/xbox-esta-a-punto-cerrar-venta-arkane-studios-garantizando-futuro-juego-blade-the-verge",
-      "imagen": "https://i.blogs.es/745b99/blade/1024_2000.jpeg",
+      "titulo": "Es un survival horror de ciencia ficción de culto y todo apunta a su regreso 30 años después",
+      "resumen": "Han pasado 30 años desde que en Japón viese la luz Overblood, el survival horror de ciencia ficción lanzado para la primera PlayStation. Des…",
+      "link": "https://www.vidaextra.com/accion/survival-horror-ciencia-ficcion-culto-todo-apunta-a-su-regreso-30-anos-despues",
+      "imagen": "https://i.blogs.es/d1e65f/survivorhorrorphilia_2026-12-02_16-56-47_461/1024_2000.jpeg",
       "fuente": "Vida Extra",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796146006000
+      "fecha": 1796230853000
     },
     {
-      "titulo": "El nuevo pack de Fanatical te deja elegir entre 30 videojuegos e incluso adquirir cada uno por menos de 1 euro",
-      "resumen": "Los packs de videojuegos siempre resultan de lo más interesantes y más todavía si estos te permiten ahorrar una gran cantidad de dinero. La…",
-      "link": "https://www.vidaextra.com/pc/nuevo-pack-fanatical-te-deja-elegir-30-videojuegos-e-incluso-adquirir-cada-uno-1-euro",
-      "imagen": "https://i.blogs.es/7df695/teenage-mutant-ninja-turtles-splintered-fate/1024_2000.jpeg",
+      "titulo": "State of Decay 3 encuentra nueva editora tras su salida de XBOX y pone fecha a su acceso anticipado en PC",
+      "resumen": "Después de meses en el limbo tras el reinicio de XBOX, que separó a Undead Labs de Microsoft junto a otros cuatro estudios, State of Decay 3…",
+      "link": "https://www.vidaextra.com/accion/state-of-decay-3-encuentra-nueva-editora-su-salida-xbox-pone-fecha-a-su-acceso-anticipado-pc",
+      "imagen": "https://i.blogs.es/2ac536/state-of-decay/1024_2000.jpeg",
       "fuente": "Vida Extra",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796142627000
+      "fecha": 1796229140000
     },
     {
-      "titulo": "GTA 6: versiones, tamaños de los parches y actualizaciones de lanzamiento",
-      "resumen": "GTA 6: versiones, tamaños de los parches y actualizaciones de lanzamiento Red Bull",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80Sm52NkIxak9mTERFbmF3TjhVS3ZCbk50SmxtOVUxS2dmVEM5SE9SUVRpdFU5UWdGS0I0enNVLUx0dVpwMTZwMFRpRHRzN1BlZVRIMS1URzhVTW90Z09UTkozSERjRFJ3OU9SRElWZFBsblpDUVF6WA?oc=5",
+      "titulo": "Nintendo anuncia el lanzamiento de un nuevo videojuego de la saga Kirby para marzo de 2027",
+      "resumen": "Nintendo anuncia el lanzamiento de un nuevo videojuego de la saga Kirby para marzo de 2027 NotiCel",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQU5kX0QtU3piU01ndVE0b1ZjODZmcjlfZlBSQnNDZWI5ZC1fLWdQQTlwd1BRN0dMVnI4SV92eVkzUmNwTDNHTTgwRmFHVERTQnRHazN6bVNob3JPNVVtaDhEZXRad20tUEw0aHJMZzgtdms1NEx6NHFKc2lWZ3RXSkJZb05JSElnbllfZlB6WlYzSDB4MlFQTFMxeWNJbDhRRDEzU3NwQW9MQzRZcUt5SVZUREkxSVdMMm1zSlZDak5KSGRkdm1tRnNOdTJKME5EUHlxQ240Zw?oc=5",
+      "imagen": null,
+      "fuente": "NotiCel",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796220708000
+    },
+    {
+      "titulo": "GTA 6: Una guía de todas las misiones y capítulos",
+      "resumen": "GTA 6: Una guía de todas las misiones y capítulos Red Bull",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTdJSzNvWTE4b3Z2dDZ3ZENET2ZSYnNQQXVMUVR5RmhhbG8zVUdkd0ZhdmJFeWlwLUpHNWFlWUktdEh2dk1OMVNFcEoyLTZXN0hVRllkZUlxOXJNbkFaNmNtOTd6N2toa2d3M2E1Y011NkI2THl0bnpWSTNkTnZJUjhXUU9OM25ydFE?oc=5",
       "imagen": null,
       "fuente": "Red Bull",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796142118000
-    },
-    {
-      "titulo": "Tras 30 años, Tibia ofrece a sus jugadores la oportunidad de descubrir el mayor secreto de su historia. Desde hoy, hay 38 recompensas para conseguir",
-      "resumen": "El año que viene arrancará de la mejor manera posible con un acontecimiento muy especial para todos los jugadores de Tibia, uno de los MMORP…",
-      "link": "https://www.vidaextra.com/juegos-online/30-anos-tibia-ofrece-a-sus-jugadores-oportunidad-descubrir-mayor-secreto-su-historia-hoy-hay-38-recompensas-para-conseguir",
-      "imagen": "https://i.blogs.es/0c0e61/tibia/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796139235000
-    },
-    {
-      "titulo": "Formas en las que GTA 6 está redefiniendo los videojuegos de mundo abierto",
-      "resumen": "Formas en las que GTA 6 está redefiniendo los videojuegos de mundo abierto Red Bull",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVlZmT3M2bHRDalRWZ3Q0NUNVcHZyeVhscE5tWjd0b2Z0OFV5ZHFzNmxXQXdGYm9DQ2w1V3NvU3lDM1JaTUNNcjRITzBxbDRkVFlOUWVTbVdoeC1Mcy14ZHdJUHV4M0p2dXdVYVdvcUx5dzc0M29pb3RmNTBLSS1xb0NMLXY1cm5QU2hnQkRUWQ?oc=5",
-      "imagen": null,
-      "fuente": "Red Bull",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796133253000
-    },
-    {
-      "titulo": "GTA VI hace historia como el lanzamiento más grande en la industria del entretenimiento",
-      "resumen": "GTA VI hace historia como el lanzamiento más grande en la industria del entretenimiento Diario Las Américas",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNDZGWFczTlhXOVl6Wl9ic0hUdXAyOFFwSXk1TWtZRkRBd1RJanR0UHBfLVo5LWdkTGM5Rl93Rmd5a29ieHRuS3lxMlJUSDYzRmtSZ3k4cDRIMktQcktKTmdlNWdmY1hmRnhtdFRRSWFCWF9lRlRtdmJTc2lRR3hPaWNUZXk4c0JsTDdwSVhkRDdNOVBjTllEN01qaEJVcW9qNm5FMmV2YmRVSnhTemc5c1FGZHdQREo2cjgtZnBOUWRxS3Y1Ym5jb29VSHFuMkhZ0gHWAUFVX3lxTE1sN0gwVW16U3l5VzBaeWhrYy1SQU5jb3ZOdEZHN3pPR09zRkVJSFA5a1gxRUpBWXdaSVljenJkb3pIUkxySjdMQkM2cHI2SHBVei1hZ0JQSXFudEt4TTVrbFlTRnZnN0dyMXRpeDJMbjBPNTVudFp5MGdpcWV4TTV1UENvMm1ha0dCTVZ2Znp5YmdBcWlWdkhjTGpEMUo3ZXJDS1Frd3hSWjZEMzlRUmYybU9PbGY2UkxnUjNOdjNZQUVGdDN1RXczWHdFQzYzNFV4dlZUOUE?oc=5",
-      "imagen": null,
-      "fuente": "Diario Las Américas",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796131620000
-    },
-    {
-      "titulo": "Kojima confía tanto en que nos cagaremos por la pata abajo con OD que pensó en incluir pañales en una edición especial",
-      "resumen": "Basta con echar un vistazo a P.T. para tener muy claro que Hideo Kojima es capaz de generar terror y del bueno. El desarrollador japonés sie…",
-      "link": "https://www.vidaextra.com/aventura-plataformas/kojima-confia-que-nos-cagaremos-pata-abajo-od-que-penso-incluir-panales-edicion-especial",
-      "imagen": "https://i.blogs.es/0994c7/kojimaproductions_2026-12-01_13-20-18_041/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796128463000
-    },
-    {
-      "titulo": "Valve cancela el Steam Next Fest de febrero de 2027 y deja en una complicada situación a los desarrolladores independientes",
-      "resumen": "Valve cancela el Steam Next Fest de febrero de 2027 y deja en una complicada situación a los desarrolladores independientes Kotaku en Españo…",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZXAwYS1JMDk1V3J6dC1VMHZWOUpOTXhMNzJjVzVHZUVfZ0U0NmZpanpibmcwQ1pIZUx5Ukx2ZjA0Z09MeVRXVmRub2pEcGxsVjRMMDF0Z0xoSEFRaEJRYWJFbGlLenkycUN1VzVXekQ0MVJSOXd0bDE1a2ZOakR1b0MtWml2OHU3LTBEbnE4SUZxVEZaRWt3YzVCMWo4WGhIM2R3aGpIZ1I5ZW1QU2RScW4xRW9pWm42SzZpc0o0S3czMU1nWE54eVBCdU9lOEhGTG9qVzROWnNQVHphWnZlME1md0xDdWttQmhpVA?oc=5",
-      "imagen": null,
-      "fuente": "Kotaku en Español",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796025600000
+      "fecha": 1796141101000
     },
     {
       "titulo": "Chris Greeley, jefe global de Esports de LoL: \"España llevaba tiempo en nuestra lista y queríamos volver\"",
@@ -161,6 +151,16 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1794556800000
+    },
+    {
+      "titulo": "Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude",
+      "resumen": "Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude Xataka",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkhJc2l4bmRraEd3RmVYcXc2ZnFzb1BSWTBIOHNVNHZXeGtpd2pGclJEUUxOeV9VMkw1Qm50Z2V3V1JNMndhblp1eVpCT0tqWHRLd2JRT0FlRHB4eTVIbkFZS0N1dEN1d1Nvczd4T3lOanRFeXNyM183aXp3MVppb20xczJCemdJbW9rNXVZZ2Zjd2tNVlVicGNGWTlMRFVnYlhwcTVQNjJCNTBBalRJMGVYUUlYck05b2ZEQVh2eURQb2d6LW5hRkUyaDTSAdIBQVVfeXFMTnpuX2ViSEI0ZmU5ZWZudWl4VVYtai00a2VGa0ZwOU40UTRmOG9Kd3FENHhncThKQXpkeGdCM05wcGlFM1pybURqRUhucFMyclhEZWVmY3hncS10bUpqRU5iU2cwaFVRTFg4Zmp1WDlrd0RkbXVLek9rdDFJWlN2UWlpMmhIbnRfUGhjUXJsVWx0cXpleldzLTVIOWllQkc4SWdSQjdKNVBjd1dKck40cHZ2UUtwZW5sNkJLTXdBblJuMHlwOWF4aERHQUpoZl9aNDR3?oc=5",
+      "imagen": null,
+      "fuente": "Xataka",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1793865600000
     },
     {
       "titulo": "Mundial 2026: EA Sports predijo a España campeón; ¿mantendrá su racha perfecta?",
