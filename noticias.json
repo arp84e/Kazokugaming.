@@ -1,16 +1,106 @@
 {
-  "generado": 1796373386394,
+  "generado": 1796407024114,
   "fuentesConError": [],
   "noticias": [
     {
-      "titulo": "Clasificaciones actuales del Francia y el España",
-      "resumen": "Clasificaciones actuales del Francia y el España Sofascore",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wNUdkclIyM2dOV2pWbHljaWRSTWJCSHlnTUo2NEZCQkQ1bUJlVkZTcTJjSnZheUwxV2s0MkRrZFhScEd2TlRuaEZBTEVjNXNmUmJNc0NPMWFMbVFadmltQ190TkZxSXpyMG5hX0JXLVZpUkk?oc=5",
+      "titulo": "Rayman Legends Retold: el remake de Ubisoft divide a la crítica",
+      "resumen": "Rayman Legends Retold: el remake de Ubisoft divide a la crítica Kotaku en Español",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTkpCWjZyZEpueWk0czlXYVc4U2FsLXJZZzUxLXI1aXc5cUI0U1ZUTFZCV3Zod0tHQ0YwMG1hX0tuZVR3WThkNUVHeWRDWDZ4QkJ5TGpYS05BR3lrbzFSSFRIeGtOenFzbl9jelR1cEV6Z0dvZERZLVI4NExLVGROaHd1TVlsaTAwNmxNdGQ2bW9adw?oc=5",
       "imagen": null,
-      "fuente": "Sofascore",
+      "fuente": "Kotaku en Español",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796346154000
+      "fecha": 1796405911000
+    },
+    {
+      "titulo": "\"Por mí encantada\": la personalización de Divinity va a ser tan absurda como poder editar los genitales de un lagarto",
+      "resumen": "Una buena ración de novedades hemos recibido por parte de Larian Studios acerca de la próxima entrega de la saga Divinity. El documental en…",
+      "link": "https://www.vidaextra.com/rpg/mi-encantada-personalizacion-divinity-va-a-ser-absurda-como-poder-editar-genitales-lagarto",
+      "imagen": "https://i.blogs.es/2f2cfc/divinity-statue-larian-studios-new-rpg-baldurs-gate-3-devs/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796403624000
+    },
+    {
+      "titulo": "Wardens of Avalon es lo que pasa cuando juntas Dark Souls y Diablo IV, y el resultado tiene una pinta espectacular",
+      "resumen": "El reciente PC Gaming Show, apodado Most Wanted, no ha tenido el impacto ni los bombazos que veremos con los The Game Awards 2026, pero sí q…",
+      "link": "https://www.vidaextra.com/rpg/wardens-of-avalon-que-pasa-cuando-juntas-dark-souls-diablo-iv-resultado-tiene-pinta-espectacular",
+      "imagen": "https://i.blogs.es/08e973/woa_keyart_1080p_logo/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796396661000
+    },
+    {
+      "titulo": "Guns of Eschaton es un souls FPS con el responsable de arte de Half-Life, y también un juego que me expulsó",
+      "resumen": "Suelo ser bastante inmune a los resúmenes de una frase de nuevos videojuegos. Después de muchos años analizando títulos y jugando no poco en…",
+      "link": "https://www.vidaextra.com/accion/guns-of-eschaton-souls-fps-responsable-arte-half-life-tambien-juego-que-me-expulso",
+      "imagen": "https://i.blogs.es/2ebf76/guns/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796392827000
+    },
+    {
+      "titulo": "Nintendo quiere arruinar la diversión de los speedrunners de Zelda: Ocarina of Time al corregir sus mayores fallos",
+      "resumen": "Uno de los videojuegos al que más speedruns se le ha dedicado es a la versión original de The Legend of Zelda: Ocarina of Time de Nintendo 6…",
+      "link": "https://www.vidaextra.com/aventura-plataformas/nintendo-quiere-arruinar-diversion-speedrunners-zelda-ocarina-of-time-al-corregir-sus-mayores-fallos",
+      "imagen": "https://i.blogs.es/48b3da/zelda-ocarina-of-time-remake-epona/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796391103000
+    },
+    {
+      "titulo": "La mejor serie de 2025 tendrá segunda temporada y no se olvidará de las decisiones que tomaste en la primera",
+      "resumen": "Aunque HBO, Netflix y Amazon Prime Video cuentan con excelentes producciones, lo cierto es que en el terreno de los videojuegos también disf…",
+      "link": "https://www.vidaextra.com/aventura-plataformas/mejor-serie-2025-tendra-segunda-temporada-no-se-olvidara-decisiones-que-tomaste-primera",
+      "imagen": "https://i.blogs.es/417b1f/1000000193/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796385628000
+    },
+    {
+      "titulo": "Swen Vincke, CEO de Larian Studios: \"La enorme cantidad de decisiones y consecuencias en Divinity hace que Baldur's Gate 3 parezca un juego lineal\"",
+      "resumen": "Larian Studios ya tenía toda nuestra confianza desde hace muchos años en el género de los RPG, pero lo logrado en Baldur's Gate 3 aúpa el es…",
+      "link": "https://www.vidaextra.com/rpg/swen-vincke-ceo-larian-studios-enorme-cantidad-decisiones-consecuencias-divinity-hace-que-baldur-s-gate-3-parezca-juego-lineal",
+      "imagen": "https://i.blogs.es/52c0d8/tgas-2025-divinity-monument/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796383828000
+    },
+    {
+      "titulo": "El popular videojuego 'League of Legends' llena el Olímpic de Badalona para enfrentar a España y Francia",
+      "resumen": "El popular videojuego 'League of Legends' llena el Olímpic de Badalona para enfrentar a España y Francia El Periódico",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOel85N0VRVjRxZFhKNXFoZmpsdDJvQTltWFcwQU81QmwycFVoamt2djJKbEotVWdOMFdPcFdvczJXb0ctcGRxWmg5RXZTMFZOcGZ3QURfUU02eUpmbkFTYzVoNnZTU1RHTUQzYkRkRVNTbVpPQUE4ckNCUVBua2FnRFhub29TVDU4STJoX1RwRlFrZmtub2FqeUpWQmR2c2YtVHBwdkhVOWtJR1dLRW1TTWVqYTJibzVl0gG4AUFVX3lxTE1KazNkR09NU2NLVUstUi1rTEdTdzdmR2lKOVZ3YndKeER6RnlLM09JRXhDNmEwMzhwU0ExanBMdUFhVmFPaThLcDB1dnBvNHNOU0VOWS1jc1pJRXRBbjRzNE84MmdKeElQb3d1bmZjRjBaa0c2ZW1KcG1SN3pMQVU2UmdkN3JmTWRSMVAxOFN2TGNTLUM4bk5qN3k5M21zMGY2Z0JjZVBPdWxWTUJuWWw4eTZnek96dFc?oc=5",
+      "imagen": null,
+      "fuente": "El Periódico",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796383090000
+    },
+    {
+      "titulo": "Cada vez más jugadores están perdiendo la diversión de los videojuegos y su solución es la regla del tres",
+      "resumen": "Disfrutar de los videojuegos a veces puede ser todo un reto en sí mismo. Cada día salen más y más juegos y no resulta fácil mantener la pers…",
+      "link": "https://www.vidaextra.com/industria/cada-vez-jugadores-estan-perdiendo-diversion-videojuegos-su-solucion-regla-tres",
+      "imagen": "https://i.blogs.es/6d5082/uncharted-4-nathan-elena-playstation/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796382022000
+    },
+    {
+      "titulo": "Escape From Tarkov anuncia que introducirá una \"mecánica realista\" que los jugadores han esperado durante años",
+      "resumen": "La Temporada 1: Kord Breach de Escape From Tarkov acabará el próximo 7 de diciembre y ya sabemos (más o menos) cuándo comenzará la segunda t…",
+      "link": "https://www.vidaextra.com/fps/escape-from-tarkov-anuncia-que-introducira-mecanica-realista-que-jugadores-han-esperado-durante-anos",
+      "imagen": "https://i.blogs.es/93ed4b/tarkov-1/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796380579000
     },
     {
       "titulo": "Programa de videojuegos apoya a niños hospitalizados en San Antonio como terapia de distracción",
@@ -23,16 +113,6 @@
       "fecha": 1796343000000
     },
     {
-      "titulo": "El formato físico empieza a parecer tan viejuno que GOG está pidiendo fotos de cajas para recordarlas con nostalgia",
-      "resumen": "Que el formato físico está perdiendo la batalla frente al formato digital es un hecho y las decisiones de empresas como PlayStation para ret…",
-      "link": "https://www.vidaextra.com/industria/formato-fisico-empieza-a-parecer-viejuno-que-gog-esta-pidiendo-fotos-cajas-para-recordarlas-nostalgia",
-      "imagen": "https://i.blogs.es/1ada1f/captura-de-pantalla-2026-12-03-173440/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796328022000
-    },
-    {
       "titulo": "Xsolla y Stevenage FC unen fuerzas para celebrar el Día Internacional de las Personas con Discapacidad y ayudar a que más personas experimenten la alegría de los videojuegos",
       "resumen": "Xsolla y Stevenage FC unen fuerzas para celebrar el Día Internacional de las Personas con Discapacidad y ayudar a que más personas experimen…",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVVEzX0E2OUdiZWxUQmstSEJJdUlnZWp3MW5TeTVYcFVhaG5LbEVZT1hTcHJYQXUzdDF5TFl3blFkX3lXbXN4dGNxSzVkYU9LalpsZ1gyeXZXWWZuazFiTWplWjhYQXNjenE1aHVfdXZMZERBeHRWdWwzWDNjUG1GTDBLcEFuOTJHdWE3QTVOd0tPQWNvdFN1akZmbUp4WjNVUlVGekppNFFNYklfemF2ZThrcEVPTmJDdUJOVzlVVVFxUHlFclhTeDloWGFNWjROX3VMbERhMHlqLXJIU0NpTzlHN3REWEt2TTFlZ2tEblBFa3NLdXQ5OXVFLUdza0czT1FnQ1RLQTRCZkU?oc=5",
@@ -41,46 +121,6 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1796326324000
-    },
-    {
-      "titulo": "Confirmados los seis videojuegos para descargar gratis con Amazon Prime Gaming en diciembre de 2026",
-      "resumen": "Las fiestas navideñas están a la vuelta de la esquina y Amazon quiere que pasemos una época en la que no falte el entretenimiento. Eso mismo…",
-      "link": "https://www.vidaextra.com/pc/confirmados-seis-videojuegos-para-descargar-gratis-amazon-prime-gaming-diciembre-2026",
-      "imagen": "https://i.blogs.es/e1faa9/warhammer/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796322537000
-    },
-    {
-      "titulo": "La polémica con Pickmos no hace más que aumentar y su nuevo adelanto solo demuestra que cada vez es más clon de Pokémon y Palworld",
-      "resumen": "Algo que siempre ha sucedido desde el primer momento en el que Pickmos fue anunciado es que ha estado rodeado de demasiada polémica. No es p…",
-      "link": "https://www.vidaextra.com/rpg/polemica-pickmos-no-hace-que-aumentar-su-nuevo-adelanto-solo-demuestra-que-cada-vez-clon-pokemon-palworld",
-      "imagen": "https://i.blogs.es/59fd4a/pickmos/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796320942000
-    },
-    {
-      "titulo": "El nuevo mapa de Call of Duty haría llorar al espíritu de Machinima y entiendo que le lluevan críticas a Activision",
-      "resumen": "Call of Duty ha vivido en una montaña rusa de aciertos y desastres desde 2019, lo cual ha generado un ambiente de jugadores con la paciencia…",
-      "link": "https://www.vidaextra.com/fps/nuevo-mapa-call-of-duty-parece-sacado-borrachera-amigos-entiendo-que-le-lluevan-criticas-a-activision",
-      "imagen": "https://i.blogs.es/fb5c83/modern-warfare/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796319360000
-    },
-    {
-      "titulo": "Tras más de cuatro años de espera, el videojuego de Marvel's Iron Man desata toda su espectacularidad en su primer tráiler oficial",
-      "resumen": "Han pasado más de cuatro años desde que Electronic Arts anunció que estaba trabajando en un nuevo videojuego de Iron Man junto a Motive Stud…",
-      "link": "https://www.vidaextra.com/accion/cuatro-anos-espera-videojuego-marvel-s-iron-man-desata-toda-su-espectacularidad-su-primer-trailer-oficial",
-      "imagen": "https://i.blogs.es/e2fd07/iron-man/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796314500000
     },
     {
       "titulo": "Regalos de Navidad: Pesadillas y bajo rendimiento escolar alertan sobre el impacto de videojuegos en niños",
@@ -103,64 +143,14 @@
       "fecha": 1796313081000
     },
     {
-      "titulo": "Que Nintendo \"se está poniendo bastante insistente\" con las tarjetas llave de juego no debe sorprender: los datos le dan la razón",
-      "resumen": "Siempre ha habido debate acerca de la existencia de las tarjetas llave de juego para Nintendo Switch 2, pues es una forma que tiene Nintendo…",
-      "link": "https://www.vidaextra.com/nintendo-switch-2/que-nintendo-se-esta-poniendo-bastante-insistente-tarjetas-llave-juego-no-debe-sorprender-datos-le-dan-razon",
-      "imagen": "https://i.blogs.es/e15b7e/kirbyandtheworldbeyond_story_01_cd/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796312129000
-    },
-    {
-      "titulo": "GTA 6 quería seguir la línea de GTA V y contar con tres protagonistas, pero la historia de amor de Jason y Lucía tuvo más peso",
-      "resumen": "Uno de los puntos más fuertes de GTA 6 es su pareja de protagonistas, que a su vez es una de las principales novedades con respecto a otras…",
-      "link": "https://www.vidaextra.com/accion/gta-6-queria-seguir-linea-gta-v-contar-tres-protagonistas-historia-amor-jason-lucia-tuvo-peso",
-      "imagen": "https://i.blogs.es/1c2962/gta6-jason-lucia/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796304625000
-    },
-    {
-      "titulo": "Rockstar se ha dejado más pasta en la banda sonora de GTA 6 que lo que costó crear el GOTY 2025",
-      "resumen": "Todavía estamos expectantes por conocer el presupuesto de GTA 6, pero podemos dar por seguro que superará la barrera de los 1.000 millones d…",
-      "link": "https://www.vidaextra.com/accion/rockstar-se-ha-dejado-pasta-banda-sonora-gta-6-que-que-costo-crear-goty-2025",
-      "imagen": "https://i.blogs.es/3abf0a/vice_city_18.001ebutl6h-9w/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796301140000
-    },
-    {
-      "titulo": "Luis Enrique: “Me pasé el GTA VI hace una semana”",
-      "resumen": "Luis Enrique: “Me pasé el GTA VI hace una semana” Diario AS",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM29IVHd3VUdYWTR2ZlFRNkJidjRmQkpvRnNPc2pRU1p1b0JBUmhIWXNtcXNlSVAxT0hFdk5ZTF9taE9YRDI2Y1VMSEszMmNnUndNb3NuTmxfQnlXOFRESEFCZGJXLU1EdXhFbUpvelZ5Ul9fTXFMbXI4b2NJREx3VE00TTh6dnlmaFAtTHZXUTJaNXRrY0NuTWJSV0c1LVV2emVqbmlQT1VoWWNfcVB2ZGNIb9IBxwFBVV95cUxQSEdrb2dnN2VsN2JaOWhVMWNZRnY3ZExRa0Z5SUU4Zk9IMjNZTXZIT1BoRHR0bzVRZmoxbnRiRE44cW9oTEJKTHVSX0M4UE5jOURSYzFHRFQwaTRXMW1jMkpKVWNEWTVUdDJTTHlVNGF6Z1dlZzM3NXkyVHFkNHdoVG54ckdZUXFmTTQ0RHpUQTYwUXo2cWNRS0FvQkExLUxjcnNtZWtKTWVXdm5nRG1PUXJ2bi1iN05uRExvdGhtUXozYzdoYnd3?oc=5",
+      "titulo": "Le confesó que juega videojuegos... como su hijo de 16 años",
+      "resumen": "Le confesó que juega videojuegos... como su hijo de 16 años Univision",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVFyRmVDbm04X1ZpRnV0RG1RdnUwR18xZGJ0SUJ1aTJQTU1ZcjhwbElKalVYWnlVYUZrNWJqTWgzZHZMcUtMUEtFd3hsblZRYm8yVkR4MEs2b01tdFYyTWtSbTltTHAyOGdOV3gyN3dpTThZM1l1TENyTlNFWTJjbEJEdGRsOU9iYlIzQklMMDNJQU01SEltUHF4TllyRG1mZFctUG9HT19NUXJOYk5jQ01wQXZkRHBlcGc?oc=5",
       "imagen": null,
-      "fuente": "Diario AS",
+      "fuente": "Univision",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796300877000
-    },
-    {
-      "titulo": "Estos son los mejores videojuegos del año. Todos los galardonados en los Premios 3DJuegos Lenovo 2026",
-      "resumen": "Estos son los mejores videojuegos del año. Todos los galardonados en los Premios 3DJuegos Lenovo 2026 3DJuegos",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS0lNcWJtZkdtajNBZXdsMGVYYW96d2xpVGNYZlZaVDJLQUM2UW1tZTBEbjY2Z0pHQllldXlCdk96NGJtY0lLMmVyamstTWIyZVBiQi1vYThBVzlNbUY4TDZJWnFTVWdPZGFfLUhFTEIxVzVwekF2bEQyalNFc3p0QXJqajNRX05QcFhwWjl4Zjdjb3o4RjU0TzJZa2xoU2NHZWJkUXVnRVNsRW9qaXZUdGhMS0NnWU1sNnlRaU5MdTBhbUlxZm1JejVxbzdaUlhzNHdrQ9IB2gFBVV95cUxQbGpZWF9ueDRfRGRja3lHYncxWWFjVndiWFM4Wno3RUVYbmRPWmxhNEZ3T2VPb2gtaUdTUnVjaEZxeEdueG5vQ3ZVNWhCTm11YU16THhMTEdoTko0T252WmlpNjBDQ0xTcUVteTlIQlpTenJOa1Z6TDF5UmRuMXRjRlZJLWh1dG1GcG8xX2hqRFFwUWRGS2JWbjNIVjRXWFZRX0x6S1d1TmhZeEFOaHBPdlBIWldPbDlkSWFmeTFPR00zY0libWtfaXlFZE4yaTdZWmtRTTlMT3Nndw?oc=5",
-      "imagen": null,
-      "fuente": "3DJuegos",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796243100000
-    },
-    {
-      "titulo": "Final del campeonato de España de Esports de Rocket League",
-      "resumen": "Final del campeonato de España de Esports de Rocket League Ayuntamiento Rivas Vaciamadrid",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbEVZUUJQLW1sdXBvYi1tMDhkV2lyN05oQ2JKaVJNMGI1WVZMbDljRDBrbWdDZTh1SnJYakRpb0pab1BLVGowX2NhbFczc0w3TEJ6TzR1WXJiRE50NXdKVERxbmN6WWMxd0FRdmQxd3hfTnQwVVQ4R3N2S1MwNmdPMGNxTWg2RWFSUWxoZ1BVTlQwTHV6REJ6Qk5zcG5UWjBwMTQwZjBuc1BfblNCLVRGWldTWDRnTFE5dFBNZkdfU0RkQmJW?oc=5",
-      "imagen": null,
-      "fuente": "Ayuntamiento Rivas Vaciamadrid",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1795446005000
+      "fecha": 1796274000000
     },
     {
       "titulo": "Chris Greeley, jefe global de Esports de LoL: \"España llevaba tiempo en nuestra lista y queríamos volver\"",
@@ -171,6 +161,16 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1795420800000
+    },
+    {
+      "titulo": "Mundial 2026: EA Sports predijo a España campeón; ¿mantendrá su racha perfecta?",
+      "resumen": "Mundial 2026: EA Sports predijo a España campeón; ¿mantendrá su racha perfecta? Sports Illustrated",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRHR4QTVzOWpZdHlfSHFuN0pWUERyQ09kbXFEbG52bklOc2Q2ZzJZVExtWFFEaWs2TDdOS2JZZ3otRndNZUZUc1JEYVotVzJ4NWtGUG5URldRUDNZLXBkOFM3eHZwVHVsVXhtWnJiUDdVYzVjTEhHNG5HS2FoYVZlWEJ3eUFIUnk3QVE?oc=5",
+      "imagen": null,
+      "fuente": "Sports Illustrated",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1784358000000
     }
   ]
 }
