@@ -1,16 +1,26 @@
 {
-  "generado": 1796432235519,
+  "generado": 1796461373111,
   "fuentesConError": [],
   "noticias": [
     {
-      "titulo": "Google lanza Pillowfort, así nacen juegos 2D y 3D de un boceto",
-      "resumen": "Google lanza Pillowfort, así nacen juegos 2D y 3D de un boceto Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMk52YnAtQjVRMld3X24xeUFrQ1BhaWxTNzV5Z3RYWk4wSjFZNnktZDQ3Zi1VcGMtc1FKS084U3haQWt2VVdsLVlEc2lQUDhGNzN3YjRURlItMkZyUndESl90cXN4aWNnNnlkOGZnYVBXMXpOZF83RlpWOTFvUXo1YmY2SQ?oc=5",
-      "imagen": null,
-      "fuente": "Pasquale Pillitteri",
+      "titulo": "En Fallout hay mucha radiación, ¿pero cuáles son los lugares más radiactivos que puedes visitar en los juegos?",
+      "resumen": "El universo de Fallout ha enseñado a muchas personas qué es un contador Geiger y por qué jamás hay que ignorar su sonido característico. S.T…",
+      "link": "https://www.vidaextra.com/rpg/fallout-hay-mucha-radiacion-cuales-lugares-radiactivos-que-puedes-visitar-juegos",
+      "imagen": "https://i.blogs.es/5efa12/fallout/1024_2000.jpeg",
+      "fuente": "Vida Extra",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796418190000
+      "fecha": 1796454024000
+    },
+    {
+      "titulo": "Perfil del gamer argentino: por qué los videojuegos no son (solo) cosa chicos",
+      "resumen": "Perfil del gamer argentino: por qué los videojuegos no son (solo) cosa chicos La Nación",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMm04blR4a0ZPV09XTVVLSjlzYmZDY1JaQ2NfU0phZW5MT1NXNHJXbzhFWUFLVGpRekpKS210eGFYREtZZDdYUnNRS0lyS21YcFdYaWxQa05Xa2h5RzFXMjdGaGNWX0FZVjYzZkZ5d3FIQUNveUtyYlpxNXktOWdUcVNkX2ZvVWRsMGJsS01zM1ZrUDFET2FlMnJCelJkX0I1ajJGWGQyZjJHQzJobk9nSV9KMjNPbk9NR3VoSldnMA?oc=5",
+      "imagen": null,
+      "fuente": "La Nación",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796450059000
     },
     {
       "titulo": "Las Adepta Sororitas de Warhammer 40K van a destruir Darktide: ya he jugado con ellas durante varias horas en un acceso anticipado",
@@ -23,14 +33,14 @@
       "fecha": 1796410800000
     },
     {
-      "titulo": "Los videojuegos con más premios de la historia de The Game Awards: de RDR2 al récord de Expedition 33",
-      "resumen": "Los videojuegos con más premios de la historia de The Game Awards: de RDR2 al récord de Expedition 33 Diario AS",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbnMtaHJ4X3FFV1h0YWtUTjMyaTRKWXcxd2lwVzBXYU4tcTVJc0RXNEZGOFFCY2IwREZmZGpZLWY1bHBMMHZLS2VfcXZvdWxjbHd4VXlVVlU2QnR1NkQ1THdaclJQSzB4S2JaVzBLVnhRZ1ZqR0toUENDWmFSXzVseWVTRHRBaGtJcWdmdDMxX2htUVZET2VlR3RiZmtFdjlXMU51ZVpjbzFxVDR1OGRSMElBeEIzSHJhcDFsc0o0ZVFUYXdQWldsSXU4azc2UlN6cnM5dG5YQUFKYVpwSWpxT9IB9AFBVV95cUxPMWNJcGEzS3ZMdXBRM2tMbHJXRFhoQ2VYQW9mMW83V3JINUtrV20zZk9sRThUcVVJeXMwMGFSR2ZJeXV0bEcwMG9iUWpnRXFKNlN0ekZnRGZ3bkVnNVZHeEUxU1d3cVBUUjlwTGM4X1IzT2hTbFZIQ2d6dHRzOEs0N3U0bm12VHJHRE9aaEFRU0xmNDBGTXRDdmo1TlZkSGl5ZjJjWUtUODR0RzBtSTlrRmlvejJEbGs5dDZjYTRNZjFwMXplWm5JU0pXQUQzcUxpTlVvZFY1NzhIempNb1VjQWkwVDFFd2lPVkhtamZSeTM4MWw1?oc=5",
+      "titulo": "Rayman Legends Retold: el remake de Ubisoft divide a la crítica",
+      "resumen": "Rayman Legends Retold: el remake de Ubisoft divide a la crítica Kotaku en Español",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTkpCWjZyZEpueWk0czlXYVc4U2FsLXJZZzUxLXI1aXc5cUI0U1ZUTFZCV3Zod0tHQ0YwMG1hX0tuZVR3WThkNUVHeWRDWDZ4QkJ5TGpYS05BR3lrbzFSSFRIeGtOenFzbl9jelR1cEV6Z0dvZERZLVI4NExLVGROaHd1TVlsaTAwNmxNdGQ2bW9adw?oc=5",
       "imagen": null,
-      "fuente": "Diario AS",
+      "fuente": "Kotaku en Español",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796404500000
+      "fecha": 1796405911000
     },
     {
       "titulo": "\"Por mí encantada\": la personalización de Divinity va a ser tan absurda como poder editar los genitales de un lagarto",
@@ -41,6 +51,16 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1796403624000
+    },
+    {
+      "titulo": "El entrenador del PSG, Luis Enrique: \"Ya terminé Grand Theft Auto VI\"",
+      "resumen": "El entrenador del PSG, Luis Enrique: \"Ya terminé Grand Theft Auto VI\" ESPN Deportes",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR01RVFVUWHhvRUc4RFpBWDlFTWlyTlUxa2FrN09SaENyU2JwQnRyalBrRkFRWjNrRE5TYlc4b29TMzQwMXJvTDhqb3oyYlNLUVdWeGI2b1E0REJELXd1U0hzczdJT1piUFB5VEZMU2wwY3RoeXBsb3hPOUUtaGtjUFBxcnFUdkVEOEd5NXZfTG4xR2J4clJNV1hyWjFmZEc5VHc?oc=5",
+      "imagen": null,
+      "fuente": "ESPN Deportes",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796399580000
     },
     {
       "titulo": "Wardens of Avalon es lo que pasa cuando juntas Dark Souls y Diablo IV, y el resultado tiene una pinta espectacular",
@@ -93,26 +113,6 @@
       "fecha": 1796383828000
     },
     {
-      "titulo": "El popular videojuego 'League of Legends' llena el Olímpic de Badalona para enfrentar a España y Francia",
-      "resumen": "El popular videojuego 'League of Legends' llena el Olímpic de Badalona para enfrentar a España y Francia El Periódico",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOel85N0VRVjRxZFhKNXFoZmpsdDJvQTltWFcwQU81QmwycFVoamt2djJKbEotVWdOMFdPcFdvczJXb0ctcGRxWmg5RXZTMFZOcGZ3QURfUU02eUpmbkFTYzVoNnZTU1RHTUQzYkRkRVNTbVpPQUE4ckNCUVBua2FnRFhub29TVDU4STJoX1RwRlFrZmtub2FqeUpWQmR2c2YtVHBwdkhVOWtJR1dLRW1TTWVqYTJibzVl0gG4AUFVX3lxTE1KazNkR09NU2NLVUstUi1rTEdTdzdmR2lKOVZ3YndKeER6RnlLM09JRXhDNmEwMzhwU0ExanBMdUFhVmFPaThLcDB1dnBvNHNOU0VOWS1jc1pJRXRBbjRzNE84MmdKeElQb3d1bmZjRjBaa0c2ZW1KcG1SN3pMQVU2UmdkN3JmTWRSMVAxOFN2TGNTLUM4bk5qN3k5M21zMGY2Z0JjZVBPdWxWTUJuWWw4eTZnek96dFc?oc=5",
-      "imagen": null,
-      "fuente": "El Periódico",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796383090000
-    },
-    {
-      "titulo": "Cada vez más jugadores están perdiendo la diversión de los videojuegos y su solución es la regla del tres",
-      "resumen": "Disfrutar de los videojuegos a veces puede ser todo un reto en sí mismo. Cada día salen más y más juegos y no resulta fácil mantener la pers…",
-      "link": "https://www.vidaextra.com/industria/cada-vez-jugadores-estan-perdiendo-diversion-videojuegos-su-solucion-regla-tres",
-      "imagen": "https://i.blogs.es/6d5082/uncharted-4-nathan-elena-playstation/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796382022000
-    },
-    {
       "titulo": "Programa de videojuegos apoya a niños hospitalizados en San Antonio como terapia de distracción",
       "resumen": "Programa de videojuegos apoya a niños hospitalizados en San Antonio como terapia de distracción Univision",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMXMxOXIyWTdnTW92V05oLUpKWGVNNS1QS1RoUC1wcHZqZ0hZYnVUTjZyVWo0dTVObUlhQ0FPUzI2MExKZ1p6ek93QTZtWGE5SGlVakVuRXlTRWQ1eUdvMXEyNkxEZmpWZmU1NVlvbVRzTXg2TWxZLVg2NmZobmp2emRLa1JBQlNPU09wNURfVS1wWkRPTGpYcGNoVlFlRzVoTFcySGViLTJHcXBfOVZmRExmS0k2Rk1QLXlxc1EwcWJjNUF2SldYdlZGT05nWDFTOTNUaTM0ZVRrYVlMZmpoZWI1NlI?oc=5",
@@ -123,14 +123,14 @@
       "fecha": 1796343000000
     },
     {
-      "titulo": "“Es la colección de videojuegos más importante de la historia”: GameStop pone en subasta la bóveda de la revista Game Informer que valdría millones de dólares",
-      "resumen": "“Es la colección de videojuegos más importante de la historia”: GameStop pone en subasta la bóveda de la revista Game Informer que valdría m…",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnAwVUNxOURqYjNvT2ZDdTVtaGk4ZzduSGpscGNmcUpodXFfeWNiOGhvRlRxSGJvYXBidU1XU0k5WU9FWVc2MTdudlJyYVBNbnVQR2tNZk10U1J4VkxQbVk2dlR1bFo4cnpfVUU3bWxkZkc3ZS05LWpFcjhRVHUwZmZna1lyOWptQlMwdmFiWF83S1pRY1VEYkozeWQwNGo2TGFGOTV3?oc=5",
+      "titulo": "El popular videojuego que inspira a los niños a ser héroes del océano",
+      "resumen": "El popular videojuego que inspira a los niños a ser héroes del océano CNN en Español",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVDU4WUpMdV9Ba0FNaDJLVng0aHVwUFVRUXY5NUMza19BNXFKTzFjVTYxTzJHYUNySnMzLTFUZk1Sb1hhWVFvcVVZUVFaR3lpdTVZRUVfYmhzRkJnbDF5X18yWHRVSTBxQTF3ZDZZUWpqSmd6bTZlZmxqdTE5TVZXaTNCbVhOR0hoVTZNQVpEdHQ0cTFOWnNQYlo1SQ?oc=5",
       "imagen": null,
-      "fuente": "Yahoo",
+      "fuente": "CNN en Español",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796255637000
+      "fecha": 1796140708000
     },
     {
       "titulo": "Chris Greeley, jefe global de Esports de LoL: \"España llevaba tiempo en nuestra lista y queríamos volver\"",
@@ -143,24 +143,24 @@
       "fecha": 1795420800000
     },
     {
-      "titulo": "Día del Gamer: ¿Son buenos o malos los videojuegos para los católicos?",
-      "resumen": "Día del Gamer: ¿Son buenos o malos los videojuegos para los católicos? EWTN News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb29vOXhXSzRWZEg3MVFIQjN5S3diamJDWnRwS1hZOE4waTBCZ0VuWGhNVjRMTnY3aHkzSUhzTUxsZFViWVRORGZEOXVHaUV4R29KX3hpdmVrZHNFeHNJd1pYR3BoU2dGVGVuSnd2a1VhOU8wWm1RT2JRckFSRjVjYS0zMkZYdFNtY3FSMy1sd1k4enpFeUdkTUt0akdKbTJmVDln?oc=5",
+      "titulo": "Los esports de LoL en 2027 y más allá",
+      "resumen": "Los esports de LoL en 2027 y más allá LoL Esports",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hdWR2b2VtMnJTVHllNjh1alFUZmh4MkpJc19XbXRxUTZKbEZWcVpKLWlzazAybmNZUE5JTmgzTHQ1X3FyOE9UTVV2Wk1xWWhpRmV4UWVWLUdyZGZfNXBNbGVldk85ekZtS1VacElB?oc=5",
       "imagen": null,
-      "fuente": "EWTN News",
+      "fuente": "LoL Esports",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1794902400000
+      "fecha": 1794556800000
     },
     {
-      "titulo": "Sitio web de la Casa Blanca estrena 5 videojuegos de baja resolución que promueven agenda de Trump",
-      "resumen": "Sitio web de la Casa Blanca estrena 5 videojuegos de baja resolución que promueven agenda de Trump Telemundo Houston",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUlxSElYYlQzTjV1Z0txS19sVC1aN21JUDJZSEh0UkVLa2d3ejVkYnhLaC1SMjFOZEhJZV8tUGo3TjN6ZkEyN0xDd3BEYkRhR3Y1aVdxTHBSZm9EZnMwaG8wWGpZOVJ6cTZYX0ZOOHJnSFJINlIxMV9sZGw5czFWX1RhdGp6X3ZyVW9XUFZnNzdabFVY0gGcAUFVX3lxTFA4am1CN2R3SmppdGFkcWNlbE1HcmFMR3QzaTRNbTdZUXhwOEVMNlJNQXRuMnotSklmUENqZkp0bXkwZXlMay1YazdjUlRvc3E2VnM1bVB2Vzl6NEtkeVVhSHZQRVczWTQ4ODFnN1FZZjg2Unl6Uk9VR0hJZUdvamtrcmtqb3FMOU1LWW5xSDBYOThsQ2RnNERjZVFFYQ?oc=5",
+      "titulo": "Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude",
+      "resumen": "Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude Xataka",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkhJc2l4bmRraEd3RmVYcXc2ZnFzb1BSWTBIOHNVNHZXeGtpd2pGclJEUUxOeV9VMkw1Qm50Z2V3V1JNMndhblp1eVpCT0tqWHRLd2JRT0FlRHB4eTVIbkFZS0N1dEN1d1Nvczd4T3lOanRFeXNyM183aXp3MVppb20xczJCemdJbW9rNXVZZ2Zjd2tNVlVicGNGWTlMRFVnYlhwcTVQNjJCNTBBalRJMGVYUUlYck05b2ZEQVh2eURQb2d6LW5hRkUyaDTSAdIBQVVfeXFMTnpuX2ViSEI0ZmU5ZWZudWl4VVYtai00a2VGa0ZwOU40UTRmOG9Kd3FENHhncThKQXpkeGdCM05wcGlFM1pybURqRUhucFMyclhEZWVmY3hncS10bUpqRU5iU2cwaFVRTFg4Zmp1WDlrd0RkbXVLek9rdDFJWlN2UWlpMmhIbnRfUGhjUXJsVWx0cXpleldzLTVIOWllQkc4SWdSQjdKNVBjd1dKck40cHZ2UUtwZW5sNkJLTXdBblJuMHlwOWF4aERHQUpoZl9aNDR3?oc=5",
       "imagen": null,
-      "fuente": "Telemundo Houston",
+      "fuente": "Xataka",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1788505200000
+      "fecha": 1793865600000
     },
     {
       "titulo": "Mundial 2026: EA Sports predijo a España campeón; ¿mantendrá su racha perfecta?",
