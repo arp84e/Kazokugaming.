@@ -1,7 +1,57 @@
 {
-  "generado": 1796461373111,
+  "generado": 1796493497214,
   "fuentesConError": [],
   "noticias": [
+    {
+      "titulo": "La música de The Legend of Zelda es la historia de una canción inspirada en el bolero español y un tema compuesto en una noche",
+      "resumen": "Imagina que uno de los temas más famosos de la industria del videojuego no existiese. Piensa en un escenario en el que, en vez de su mítica…",
+      "link": "https://www.vidaextra.com/aventura-plataformas/musica-the-legend-of-zelda-historia-cancion-inspirada-bolero-espanol-tema-compuesto-noche",
+      "imagen": "https://i.blogs.es/f3c26d/zelda/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796485584000
+    },
+    {
+      "titulo": "9 videojuegos geniales que quizá te hayas perdido este año",
+      "resumen": "9 videojuegos geniales que quizá te hayas perdido este año WIRED",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZXpNMk9KdmZCNGJ5UGFjLXFFcVdxTVAxZDhoa0JhMG5la21LdVR3MjJ2amlIUTJUZ3BVNWlpNFZjVVFnOWtyZHA3bFlwWHo1ZjZmdXhUOFBJWmVrWktHY2tuOUk0VFNjSHluc3N4STQtMkJscmdyQlFyRUFCODd6TFpVNjFMNEN0VjZabHVLTEVGbXc?oc=5",
+      "imagen": null,
+      "fuente": "WIRED",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796479200000
+    },
+    {
+      "titulo": "Videojuegos: un futuro de consolas más caras y en la nube",
+      "resumen": "Videojuegos: un futuro de consolas más caras y en la nube UDG TV",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmxmdjlwZXhBdnZnRV82bVJLUUM0WWJEY3F0R21TeTEzUm5nSEpERlc4MHY2dk1xbDBXMGU5WkdZX085TXdmd3dpZDZIU21FWFZHZmthc1dGQnJMQVo5UlU3SnNOcVZ4SkpoZDYxSGZRMkhVVE10T1VqNWRNbThGZ2xfckFaWGF2NXJOY29UMm5WZlR5?oc=5",
+      "imagen": null,
+      "fuente": "UDG TV",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796479200000
+    },
+    {
+      "titulo": "Todo lo que debes saber sobre el evento de 'League of Legends' en Barcelona: horarios de apertura, equipos y partidos",
+      "resumen": "Todo lo que debes saber sobre el evento de 'League of Legends' en Barcelona: horarios de apertura, equipos y partidos LOS40",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYnpfX2JJVTlndWdqOTVxaDZkdDBBNXNVLWdzZWpMcVM0Z0kyeE5mWURnUWRsazFDdHF1dXRGWk90WkJ6RmpoLVZ2a0k2QWtvTVpFeGNKY0s5Q3I3TXRWajZFc3lBMWMwWVJUWXQxQldxMGZEYVFMQ09UNVJCZzdhbWpTMm5XeWNJNGdLNVB6UHk0TkFLd3Nob3V5RkwyXy1uMThQS0c0SVp6YzZ0OU5MSHh2dlRtZ0tKejBlbU5DUVZVM1cxamZYeXNDQTZMcmhVTi1wckVMUkcxLVHSAe8BQVVfeXFMTnd4UFhFLU1xVDlpNFhxWXNNczdGa2NDT041NzlOYWR3bmRvN1BJQkZnMUdxaGJ4TW9FZDlTcDR3dVFuWEFFRTFKQUplby1wVnl3YlMyTkhxQTVVMVNFeGdFaGQxSWcwaUVsTFNtRW1FRzhOLXc1dEJNQnRqMUZVUmlCTUh4S2JnMFlUZFBNZ3BkYlRQRmhXQkxUVGV2Y09RTkNOeVRjNGFTekVoSTl1Si1sa3pyYzRYVmtsS2prX1N6RkF2X2lDSzRLUDNGQy03TVpycWtJT2hwUXQ0alhCcUxUOURDUkdRMElQUEtuRE0?oc=5",
+      "imagen": null,
+      "fuente": "LOS40",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796465583000
+    },
+    {
+      "titulo": "Bully 2 nunca llegará, pero antiguos trabajadores de Rockstar desvelaron cómo iban a ser las travesuras de Jimmy Hawkins",
+      "resumen": "Uno de los proyectos que han sido olvidados por la industria y que mucha gente todavía espera con brillos en los ojos es Bully 2. La continu…",
+      "link": "https://www.vidaextra.com/accion/bully-2-nunca-llegara-antiguos-trabajadores-rockstar-desvelaron-como-iban-a-ser-travesuras-jimmy-hawkins",
+      "imagen": "https://i.blogs.es/47cbe6/0000006072/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796463979000
+    },
     {
       "titulo": "En Fallout hay mucha radiación, ¿pero cuáles son los lugares más radiactivos que puedes visitar en los juegos?",
       "resumen": "El universo de Fallout ha enseñado a muchas personas qué es un contador Geiger y por qué jamás hay que ignorar su sonido característico. S.T…",
@@ -11,16 +61,6 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1796454024000
-    },
-    {
-      "titulo": "Perfil del gamer argentino: por qué los videojuegos no son (solo) cosa chicos",
-      "resumen": "Perfil del gamer argentino: por qué los videojuegos no son (solo) cosa chicos La Nación",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMm04blR4a0ZPV09XTVVLSjlzYmZDY1JaQ2NfU0phZW5MT1NXNHJXbzhFWUFLVGpRekpKS210eGFYREtZZDdYUnNRS0lyS21YcFdYaWxQa05Xa2h5RzFXMjdGaGNWX0FZVjYzZkZ5d3FIQUNveUtyYlpxNXktOWdUcVNkX2ZvVWRsMGJsS01zM1ZrUDFET2FlMnJCelJkX0I1ajJGWGQyZjJHQzJobk9nSV9KMjNPbk9NR3VoSldnMA?oc=5",
-      "imagen": null,
-      "fuente": "La Nación",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796450059000
     },
     {
       "titulo": "Las Adepta Sororitas de Warhammer 40K van a destruir Darktide: ya he jugado con ellas durante varias horas en un acceso anticipado",
@@ -33,16 +73,6 @@
       "fecha": 1796410800000
     },
     {
-      "titulo": "Rayman Legends Retold: el remake de Ubisoft divide a la crítica",
-      "resumen": "Rayman Legends Retold: el remake de Ubisoft divide a la crítica Kotaku en Español",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTkpCWjZyZEpueWk0czlXYVc4U2FsLXJZZzUxLXI1aXc5cUI0U1ZUTFZCV3Zod0tHQ0YwMG1hX0tuZVR3WThkNUVHeWRDWDZ4QkJ5TGpYS05BR3lrbzFSSFRIeGtOenFzbl9jelR1cEV6Z0dvZERZLVI4NExLVGROaHd1TVlsaTAwNmxNdGQ2bW9adw?oc=5",
-      "imagen": null,
-      "fuente": "Kotaku en Español",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796405911000
-    },
-    {
       "titulo": "\"Por mí encantada\": la personalización de Divinity va a ser tan absurda como poder editar los genitales de un lagarto",
       "resumen": "Una buena ración de novedades hemos recibido por parte de Larian Studios acerca de la próxima entrega de la saga Divinity. El documental en…",
       "link": "https://www.vidaextra.com/rpg/mi-encantada-personalizacion-divinity-va-a-ser-absurda-como-poder-editar-genitales-lagarto",
@@ -51,16 +81,6 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1796403624000
-    },
-    {
-      "titulo": "El entrenador del PSG, Luis Enrique: \"Ya terminé Grand Theft Auto VI\"",
-      "resumen": "El entrenador del PSG, Luis Enrique: \"Ya terminé Grand Theft Auto VI\" ESPN Deportes",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR01RVFVUWHhvRUc4RFpBWDlFTWlyTlUxa2FrN09SaENyU2JwQnRyalBrRkFRWjNrRE5TYlc4b29TMzQwMXJvTDhqb3oyYlNLUVdWeGI2b1E0REJELXd1U0hzczdJT1piUFB5VEZMU2wwY3RoeXBsb3hPOUUtaGtjUFBxcnFUdkVEOEd5NXZfTG4xR2J4clJNV1hyWjFmZEc5VHc?oc=5",
-      "imagen": null,
-      "fuente": "ESPN Deportes",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796399580000
     },
     {
       "titulo": "Wardens of Avalon es lo que pasa cuando juntas Dark Souls y Diablo IV, y el resultado tiene una pinta espectacular",
@@ -93,26 +113,6 @@
       "fecha": 1796391103000
     },
     {
-      "titulo": "La mejor serie de 2025 tendrá segunda temporada y no se olvidará de las decisiones que tomaste en la primera",
-      "resumen": "Aunque HBO, Netflix y Amazon Prime Video cuentan con excelentes producciones, lo cierto es que en el terreno de los videojuegos también disf…",
-      "link": "https://www.vidaextra.com/aventura-plataformas/mejor-serie-2025-tendra-segunda-temporada-no-se-olvidara-decisiones-que-tomaste-primera",
-      "imagen": "https://i.blogs.es/417b1f/1000000193/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796385628000
-    },
-    {
-      "titulo": "Swen Vincke, CEO de Larian Studios: \"La enorme cantidad de decisiones y consecuencias en Divinity hace que Baldur's Gate 3 parezca un juego lineal\"",
-      "resumen": "Larian Studios ya tenía toda nuestra confianza desde hace muchos años en el género de los RPG, pero lo logrado en Baldur's Gate 3 aúpa el es…",
-      "link": "https://www.vidaextra.com/rpg/swen-vincke-ceo-larian-studios-enorme-cantidad-decisiones-consecuencias-divinity-hace-que-baldur-s-gate-3-parezca-juego-lineal",
-      "imagen": "https://i.blogs.es/52c0d8/tgas-2025-divinity-monument/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796383828000
-    },
-    {
       "titulo": "Programa de videojuegos apoya a niños hospitalizados en San Antonio como terapia de distracción",
       "resumen": "Programa de videojuegos apoya a niños hospitalizados en San Antonio como terapia de distracción Univision",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMXMxOXIyWTdnTW92V05oLUpKWGVNNS1QS1RoUC1wcHZqZ0hZYnVUTjZyVWo0dTVObUlhQ0FPUzI2MExKZ1p6ek93QTZtWGE5SGlVakVuRXlTRWQ1eUdvMXEyNkxEZmpWZmU1NVlvbVRzTXg2TWxZLVg2NmZobmp2emRLa1JBQlNPU09wNURfVS1wWkRPTGpYcGNoVlFlRzVoTFcySGViLTJHcXBfOVZmRExmS0k2Rk1QLXlxc1EwcWJjNUF2SldYdlZGT05nWDFTOTNUaTM0ZVRrYVlMZmpoZWI1NlI?oc=5",
@@ -123,14 +123,24 @@
       "fecha": 1796343000000
     },
     {
-      "titulo": "El popular videojuego que inspira a los niños a ser héroes del océano",
-      "resumen": "El popular videojuego que inspira a los niños a ser héroes del océano CNN en Español",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVDU4WUpMdV9Ba0FNaDJLVng0aHVwUFVRUXY5NUMza19BNXFKTzFjVTYxTzJHYUNySnMzLTFUZk1Sb1hhWVFvcVVZUVFaR3lpdTVZRUVfYmhzRkJnbDF5X18yWHRVSTBxQTF3ZDZZUWpqSmd6bTZlZmxqdTE5TVZXaTNCbVhOR0hoVTZNQVpEdHQ0cTFOWnNQYlo1SQ?oc=5",
+      "titulo": "5 videojuegos chinos muy descargados que lo están petando ahora mismo",
+      "resumen": "5 videojuegos chinos muy descargados que lo están petando ahora mismo Blogthinkbig.com",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CVGxVcTFZZDYzUl9VazR4YlZETEozRUwyMlpncU1nYjVBM2owWU9vdUdQRjl0YjFSVHNyMm5kY250UmtZV3NCUGFHVjVBeVBSV2ZjTFM1Tm9GaUpOUzlHUzFDanJlUU5Z?oc=5",
       "imagen": null,
-      "fuente": "CNN en Español",
+      "fuente": "Blogthinkbig.com",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1796140708000
+      "fecha": 1796312349000
+    },
+    {
+      "titulo": "“Es la colección de videojuegos más importante de la historia”: GameStop pone en subasta la bóveda de la revista Game Informer que valdría millones de dólares",
+      "resumen": "“Es la colección de videojuegos más importante de la historia”: GameStop pone en subasta la bóveda de la revista Game Informer que valdría m…",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnAwVUNxOURqYjNvT2ZDdTVtaGk4ZzduSGpscGNmcUpodXFfeWNiOGhvRlRxSGJvYXBidU1XU0k5WU9FWVc2MTdudlJyYVBNbnVQR2tNZk10U1J4VkxQbVk2dlR1bFo4cnpfVUU3bWxkZkc3ZS05LWpFcjhRVHUwZmZna1lyOWptQlMwdmFiWF83S1pRY1VEYkozeWQwNGo2TGFGOTV3?oc=5",
+      "imagen": null,
+      "fuente": "Yahoo",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796255637000
     },
     {
       "titulo": "Chris Greeley, jefe global de Esports de LoL: \"España llevaba tiempo en nuestra lista y queríamos volver\"",
@@ -143,24 +153,14 @@
       "fecha": 1795420800000
     },
     {
-      "titulo": "Los esports de LoL en 2027 y más allá",
-      "resumen": "Los esports de LoL en 2027 y más allá LoL Esports",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hdWR2b2VtMnJTVHllNjh1alFUZmh4MkpJc19XbXRxUTZKbEZWcVpKLWlzazAybmNZUE5JTmgzTHQ1X3FyOE9UTVV2Wk1xWWhpRmV4UWVWLUdyZGZfNXBNbGVldk85ekZtS1VacElB?oc=5",
+      "titulo": "Día del Gamer: ¿Son buenos o malos los videojuegos para los católicos?",
+      "resumen": "Día del Gamer: ¿Son buenos o malos los videojuegos para los católicos? EWTN News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb29vOXhXSzRWZEg3MVFIQjN5S3diamJDWnRwS1hZOE4waTBCZ0VuWGhNVjRMTnY3aHkzSUhzTUxsZFViWVRORGZEOXVHaUV4R29KX3hpdmVrZHNFeHNJd1pYR3BoU2dGVGVuSnd2a1VhOU8wWm1RT2JRckFSRjVjYS0zMkZYdFNtY3FSMy1sd1k4enpFeUdkTUt0akdKbTJmVDln?oc=5",
       "imagen": null,
-      "fuente": "LoL Esports",
+      "fuente": "EWTN News",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
-      "fecha": 1794556800000
-    },
-    {
-      "titulo": "Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude",
-      "resumen": "Anthropic toma medidas drásticas contra los clones de videojuegos de IA hechos con Claude Xataka",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkhJc2l4bmRraEd3RmVYcXc2ZnFzb1BSWTBIOHNVNHZXeGtpd2pGclJEUUxOeV9VMkw1Qm50Z2V3V1JNMndhblp1eVpCT0tqWHRLd2JRT0FlRHB4eTVIbkFZS0N1dEN1d1Nvczd4T3lOanRFeXNyM183aXp3MVppb20xczJCemdJbW9rNXVZZ2Zjd2tNVlVicGNGWTlMRFVnYlhwcTVQNjJCNTBBalRJMGVYUUlYck05b2ZEQVh2eURQb2d6LW5hRkUyaDTSAdIBQVVfeXFMTnpuX2ViSEI0ZmU5ZWZudWl4VVYtai00a2VGa0ZwOU40UTRmOG9Kd3FENHhncThKQXpkeGdCM05wcGlFM1pybURqRUhucFMyclhEZWVmY3hncS10bUpqRU5iU2cwaFVRTFg4Zmp1WDlrd0RkbXVLek9rdDFJWlN2UWlpMmhIbnRfUGhjUXJsVWx0cXpleldzLTVIOWllQkc4SWdSQjdKNVBjd1dKck40cHZ2UUtwZW5sNkJLTXdBblJuMHlwOWF4aERHQUpoZl9aNDR3?oc=5",
-      "imagen": null,
-      "fuente": "Xataka",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1793865600000
+      "fecha": 1794902400000
     },
     {
       "titulo": "Mundial 2026: EA Sports predijo a España campeón; ¿mantendrá su racha perfecta?",
