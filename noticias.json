@@ -1,7 +1,27 @@
 {
-  "generado": 1796515344537,
+  "generado": 1796542240614,
   "fuentesConError": [],
   "noticias": [
+    {
+      "titulo": "OCDE: dónde juegan más a videojuegos los adolescentes y su relación con los resultados escolares",
+      "resumen": "OCDE: dónde juegan más a videojuegos los adolescentes y su relación con los resultados escolares Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNamxVUWI4NV92SjdWZ3g1VmpDNTdvUnR1Rk9MdVpiN1VsVnFCaUQzYnpjc0dLRHdJN3dkYzlnS2o1bzJteHF5UTd1bW82VEUwZklHRTZoYUYzdGRDZ0tycjVHek5nVmV0U1RDZGROdVJGdHMxUDlHT0l5eTZvUno2YnRMR2Vjb3Q1OGVYUnpILTYyNUtUZDA0OVBZVGlldHM2SndGMU5kZkE5RFIydDVhN1BvQlRTdklYbGlWV3F6Szg4ZTQ?oc=5",
+      "imagen": null,
+      "fuente": "Euronews.com",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796540442000
+    },
+    {
+      "titulo": "FromSoftware escondió tantísimos detalles en Elden Ring que hoy cuesta diferenciar entre las curiosidades y los errores",
+      "resumen": "En Elden Ring, la invocación de espíritu de Latenna la Albinaúrica funciona como una arquera mágica estática que dispara ráfagas de tres fle…",
+      "link": "https://www.vidaextra.com/rpg/fromsoftware-escondio-tantisimos-detalles-elden-ring-que-hoy-cuesta-diferenciar-curiosidades-errores",
+      "imagen": "https://i.blogs.es/92be8b/elden-ring/1024_2000.jpeg",
+      "fuente": "Vida Extra",
+      "categoria": "Videojuegos",
+      "color": "bg-emerald-600",
+      "fecha": 1796540424000
+    },
     {
       "titulo": "Videojuegos creados en España para conquistar Japón y Estados Unidos",
       "resumen": "Videojuegos creados en España para conquistar Japón y Estados Unidos Mundo UR",
@@ -28,16 +48,6 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZXpNMk9KdmZCNGJ5UGFjLXFFcVdxTVAxZDhoa0JhMG5la21LdVR3MjJ2amlIUTJUZ3BVNWlpNFZjVVFnOWtyZHA3bFlwWHo1ZjZmdXhUOFBJWmVrWktHY2tuOUk0VFNjSHluc3N4STQtMkJscmdyQlFyRUFCODd6TFpVNjFMNEN0VjZabHVLTEVGbXc?oc=5",
       "imagen": null,
       "fuente": "WIRED",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796479200000
-    },
-    {
-      "titulo": "Videojuegos: un futuro de consolas más caras y en la nube",
-      "resumen": "Videojuegos: un futuro de consolas más caras y en la nube UDG TV",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmxmdjlwZXhBdnZnRV82bVJLUUM0WWJEY3F0R21TeTEzUm5nSEpERlc4MHY2dk1xbDBXMGU5WkdZX085TXdmd3dpZDZIU21FWFZHZmthc1dGQnJMQVo5UlU3SnNOcVZ4SkpoZDYxSGZRMkhVVE10T1VqNWRNbThGZ2xfckFaWGF2NXJOY29UMm5WZlR5?oc=5",
-      "imagen": null,
-      "fuente": "UDG TV",
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1796479200000
@@ -111,16 +121,6 @@
       "categoria": "Videojuegos",
       "color": "bg-emerald-600",
       "fecha": 1796392827000
-    },
-    {
-      "titulo": "Nintendo quiere arruinar la diversión de los speedrunners de Zelda: Ocarina of Time al corregir sus mayores fallos",
-      "resumen": "Uno de los videojuegos al que más speedruns se le ha dedicado es a la versión original de The Legend of Zelda: Ocarina of Time de Nintendo 6…",
-      "link": "https://www.vidaextra.com/aventura-plataformas/nintendo-quiere-arruinar-diversion-speedrunners-zelda-ocarina-of-time-al-corregir-sus-mayores-fallos",
-      "imagen": "https://i.blogs.es/48b3da/zelda-ocarina-of-time-remake-epona/1024_2000.jpeg",
-      "fuente": "Vida Extra",
-      "categoria": "Videojuegos",
-      "color": "bg-emerald-600",
-      "fecha": 1796391103000
     },
     {
       "titulo": "Programa de videojuegos apoya a niños hospitalizados en San Antonio como terapia de distracción",
